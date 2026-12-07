@@ -1,0 +1,10 @@
+# global network trained on chr18,chr19,chr21 (all cells), K* = 10 of 10 layers chosen on chr20; test chr22; mean over cells (cells with no unobserved pairs ignored); vs each chromosome's final ADMM
+# test inference seconds per layer (2 threads, shared machine): [22.0, 22.0, 22.0, 23.0, 22.0, 22.0, 22.0, 22.0, 23.0, 22.0]
+method	split	chrom	spearman_unobs_near	spearman_unobs_all	agree1	auroc_near	auroc_all
+network_K10	train	chr18	0.8971	0.5826	0.9936	0.9587	0.9651
+network_K10	train	chr19	0.8078	0.4295	0.9950	0.9519	0.9562
+network_K10	train	chr21	0.8995	0.7835	0.9857	0.9571	0.9639
+network_K10	val	chr20	0.8771	0.5480	0.9935	0.9560	0.9632
+network_K10	test	chr22	0.7728	0.5756	0.9924	0.9442	0.9474
+admm_10eig	test	chr22	0.5606	0.3551	0.9862	0.8576	0.8639
+admm_22eig	test	chr22	0.8445	0.6588	0.9947	0.9667	0.9689

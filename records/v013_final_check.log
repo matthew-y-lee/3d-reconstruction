@@ -1,0 +1,11 @@
+layer 1/9 24s
+layer 2/9 23s
+layer 3/9 22s
+layer 4/9 21s
+layer 5/9 22s
+layer 6/9 22s
+layer 7/9 22s
+layer 8/9 23s
+layer 9/9 23s
+predicted (19, 1711, 1711) in 201s
+check chr22 vs final ADMM: near 0.8026  all 0.6195

@@ -1,0 +1,25 @@
+group,variant,params,val_loss,val_loss_sd,val_auroc,val_auroc_sd,val_spearman,val_spearman_sd
+raw input only,transformer,289798,1.3458,0.0944,0.6698,0.0172,0.4962,0.0249
+raw input only,+ attention-score conv,294614,1.3485,0.1107,0.6666,0.0235,0.4967,0.0270
+raw input only,+ attention-score conv + pooled input,307735,1.2132,0.0743,0.7912,0.0084,0.5786,0.0289
+raw input only,+ DNA,296326,1.3476,0.1149,0.6743,0.0192,0.4935,0.0263
+raw input only,+ DNA + pooled input,309447,1.2055,0.0706,0.7933,0.0091,0.5782,0.0272
+raw input only,+ pooled input,302919,1.2093,0.0685,0.7912,0.0083,0.5784,0.0277
+from ADMM iterate X_5,transformer,302919,1.1326,0.1797,0.8388,0.0204,0.6661,0.0286
+from ADMM iterate X_5,+ attention-score conv,307735,1.1405,0.1783,0.8375,0.0209,0.6643,0.0272
+from ADMM iterate X_5,+ attention-score conv + pooled input,320856,1.1260,0.1925,0.8365,0.0271,0.6666,0.0296
+from ADMM iterate X_5,+ DNA,309447,1.1567,0.2168,0.8375,0.0223,0.6653,0.0270
+from ADMM iterate X_5,+ DNA + pooled input,322568,1.1221,0.1948,0.8397,0.0228,0.6677,0.0281
+from ADMM iterate X_5,+ pooled input,316040,1.1285,0.1761,0.8402,0.0218,0.6654,0.0292
+from ADMM iterate X_10,transformer,302919,0.6233,0.0736,0.9381,0.0051,0.8373,0.0134
+from ADMM iterate X_10,+ attention-score conv,307735,0.6201,0.0748,0.9385,0.0051,0.8377,0.0137
+from ADMM iterate X_10,+ attention-score conv + pooled input,320856,0.6174,0.0740,0.9384,0.0061,0.8379,0.0154
+from ADMM iterate X_10,+ DNA,309447,0.6215,0.0745,0.9385,0.0050,0.8377,0.0134
+from ADMM iterate X_10,+ DNA + pooled input,322568,0.6243,0.0765,0.9382,0.0050,0.8374,0.0137
+from ADMM iterate X_10,+ pooled input,316040,0.6218,0.0740,0.9384,0.0051,0.8376,0.0137
+from ADMM iterate X_37,transformer,302919,0.0207,0.0039,0.9997,0.0000,0.9952,0.0001
+from ADMM iterate X_37,+ attention-score conv,307735,0.0200,0.0038,0.9997,0.0000,0.9952,0.0001
+from ADMM iterate X_37,+ attention-score conv + pooled input,320856,0.0200,0.0034,0.9997,0.0000,0.9951,0.0001
+from ADMM iterate X_37,+ DNA,309447,0.0198,0.0033,0.9998,0.0000,0.9952,0.0001
+from ADMM iterate X_37,+ DNA + pooled input,322568,0.0202,0.0035,0.9998,0.0000,0.9951,0.0002
+from ADMM iterate X_37,+ pooled input,316040,0.0197,0.0033,0.9998,0.0000,0.9952,0.0001

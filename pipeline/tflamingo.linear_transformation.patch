@@ -1,0 +1,36 @@
+diff --git a/tFlamingorLite/R/tflamingo.linear_transformation.R b/tFlamingorLite/R/tflamingo.linear_transformation.R
+index 9eff0a3..a94b417 100644
+--- a/tFlamingorLite/R/tflamingo.linear_transformation.R
++++ b/tFlamingorLite/R/tflamingo.linear_transformation.R
+@@ -36,7 +36,11 @@ tflamingo.linear_transformation <- function(code_path,chr_name,resolution,input_
+     # given a matrix, get the values, row index and column index
+     sc_frame <- list()
+     for(i in 1:length(sc_mat)){
+-        tmp_frame <- Matrix::summary(Matrix::Matrix(sc_mat[[i]],sparse=T))
++        # (i, j, x) triplets of non-zero entries in column-major order; equivalent to
++        # Matrix::summary(Matrix::Matrix(m, sparse=T)) but does not fail when a cell's map is
++        # diagonal-only (Matrix() then returns a ddiMatrix whose summary has no columns).
++        nz_idx <- which(sc_mat[[i]] != 0, arr.ind = TRUE)
++        tmp_frame <- data.frame(i = nz_idx[,1], j = nz_idx[,2], x = sc_mat[[i]][nz_idx])
+         id_x <- tmp_frame[,1]
+         id_y <- tmp_frame[,2]
+         sc_frame[[i]] <- data.frame(x=tmp_frame[,1],y=tmp_frame[,2],dist = abs(tmp_frame[,2]-tmp_frame[,1])*resolution,IF=tmp_frame[,3],
+@@ -51,10 +55,17 @@ tflamingo.linear_transformation <- function(code_path,chr_name,resolution,input_
+         x[,3] <- log(x[,3])
+         x[,4] <- log(x[,4])
+         x <- as.data.frame(x)
++        N <- floor(chr_size[match(chr_name,chr_size[,1]),2]/resolution)+1
++        if(nrow(x) == 0){
++            # no off-diagonal contacts at this resolution: leave the cell's map empty so that
++            # tensor completion imputes it entirely (the original code errors here)
++            print(paste0("Cell ",i,": no off-diagonal contacts at resolution ",resolution,"; writing an all-zero map"))
++            pred_sc_if[[i]] <- matrix(0, N, N)
++            next
++        }
+         x$'ifxy' <- diag(as.matrix(sc_mat[[1]] ))[x[,1]]*diag(as.matrix(sc_mat[[1]] ))[x[,2]]
+         transfered_if <- pred_val(x,lm_list)
+         transfered_if <- do.call(rbind,transfered_if)
+-        N <- floor(chr_size[match(chr_name,chr_size[,1]),2]/resolution)+1
+         tf_mat <- Matrix::sparseMatrix(
+         i = transfered_if[,1],
+         j = transfered_if[,2],

@@ -1,0 +1,59 @@
+{
+ "args": {
+  "inst_dir": "<data>/pipeline3/LRTC_high_res_contact_maps/high_resolution_instrumented",
+  "final": "<data>/pipeline3/LRTC_high_res_contact_maps/high_resolution.npy",
+  "out_dir": "<data>/v004_nn30kb/global_pilot",
+  "targets": "2,5",
+  "fold": 0,
+  "k_folds": 5,
+  "steps": 30,
+  "rows": 256,
+  "lr": 0.03,
+  "hidden": 16,
+  "no_mlp": false,
+  "w_obs": 1.0,
+  "rho": 1.1,
+  "threads": 2,
+  "seed": 0,
+  "save_pred": false
+ },
+ "val_cells": [
+  2,
+  4,
+  15,
+  17
+ ],
+ "layers": [
+  {
+   "layer": 0,
+   "target_iter": 2,
+   "tau": 18327.681640625,
+   "tau_admm": 8264.462809917353,
+   "loss_first": 0.7211269438266754,
+   "loss_last": 0.24818073511123656,
+   "sec_eig": 49.94154620170593,
+   "sec_layer": 102.69008302688599,
+   "net_vs_final_near": 0.5031109472840123,
+   "net_vs_final_all": 0.3147654885751158,
+   "net_vs_target_near": 0.9050087204516165,
+   "admm_same_eigs_vs_final_near": 0.41060331644799297,
+   "admm_target_vs_final_near": 0.49300119060557707
+  },
+  {
+   "layer": 1,
+   "target_iter": 5,
+   "tau": 16410.162109375,
+   "tau_admm": 6209.213230591548,
+   "loss_first": 0.7563450872898102,
+   "loss_last": 0.14501147270202636,
+   "sec_eig": 64.58518385887146,
+   "sec_layer": 132.33691310882568,
+   "net_vs_final_near": 0.6058217415215819,
+   "net_vs_final_all": 0.40636309368425855,
+   "net_vs_target_near": 0.9466852808512494,
+   "admm_same_eigs_vs_final_near": 0.4443950355789768,
+   "admm_target_vs_final_near": 0.6223060774086575
+  }
+ ],
+ "seconds_total": 242.44288802146912
+}

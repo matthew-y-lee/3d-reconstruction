@@ -1,0 +1,217 @@
+{
+ "args": {
+  "inst_dir": "<data>/pipeline3/LRTC_high_res_contact_maps/high_resolution_instrumented",
+  "final": "<data>/pipeline3/LRTC_high_res_contact_maps/high_resolution.npy",
+  "out_dir": "<data>/v004_nn30kb/global_K10_dualfit/fold1",
+  "targets": "2,5,10,14,19,25,32,40,50,149",
+  "fold": 1,
+  "k_folds": 5,
+  "steps": 60,
+  "rows": 256,
+  "lr": 0.03,
+  "hidden": 16,
+  "no_mlp": false,
+  "w_obs": 1.0,
+  "rho": 1.1,
+  "threads": 2,
+  "seed": 0,
+  "dual_fit": true,
+  "save_pred": true
+ },
+ "val_cells": [
+  8,
+  9,
+  10,
+  11
+ ],
+ "layers": [
+  {
+   "layer": 0,
+   "target_iter": 2,
+   "dual_coef": [
+    0.0,
+    2.406046152114868
+   ],
+   "tau": 16605.341796875,
+   "tau_admm": 8264.462809917353,
+   "loss_first": 0.6273310542106628,
+   "loss_last": 0.17182716429233552,
+   "sec_eig": 22.971730947494507,
+   "sec_layer": 130.9288067817688,
+   "net_vs_final_near": 0.4952752922051664,
+   "net_vs_final_all": 0.3044832483968587,
+   "net_vs_target_near": 0.9149327059923015,
+   "admm_same_eigs_vs_final_near": 0.41212521729618484,
+   "admm_target_vs_final_near": 0.49449060389849875
+  },
+  {
+   "layer": 1,
+   "target_iter": 5,
+   "dual_coef": [
+    1.2266991138458252,
+    1.412302017211914
+   ],
+   "tau": 16063.3056640625,
+   "tau_admm": 6209.213230591548,
+   "loss_first": 0.7402875483036041,
+   "loss_last": 0.2584488272666931,
+   "sec_eig": 45.86019492149353,
+   "sec_layer": 142.49037098884583,
+   "net_vs_final_near": 0.6121057079494294,
+   "net_vs_final_all": 0.4171703111748737,
+   "net_vs_target_near": 0.866178055545298,
+   "admm_same_eigs_vs_final_near": 0.4473295537375807,
+   "admm_target_vs_final_near": 0.6221904573532104
+  },
+  {
+   "layer": 2,
+   "target_iter": 10,
+   "dual_coef": [
+    1.2119896411895752,
+    1.186435341835022
+   ],
+   "tau": 17176.376953125,
+   "tau_admm": 3855.432894295315,
+   "loss_first": 0.5036425292491913,
+   "loss_last": 0.14327515065670013,
+   "sec_eig": 56.239349126815796,
+   "sec_layer": 140.88478112220764,
+   "net_vs_final_near": 0.7568487315662131,
+   "net_vs_final_all": 0.5867758455353427,
+   "net_vs_target_near": 0.9284052243720856,
+   "admm_same_eigs_vs_final_near": 0.49449060389849875,
+   "admm_target_vs_final_near": 0.7698438580161253
+  },
+  {
+   "layer": 3,
+   "target_iter": 14,
+   "dual_coef": [
+    1.0356485843658447,
+    0.8460527658462524
+   ],
+   "tau": 10663.90625,
+   "tau_admm": 2633.3125430607975,
+   "loss_first": 0.426940256357193,
+   "loss_last": 0.11176543682813644,
+   "sec_eig": 60.704797983169556,
+   "sec_layer": 152.80364394187927,
+   "net_vs_final_near": 0.8422807421652305,
+   "net_vs_final_all": 0.7045933644852724,
+   "net_vs_target_near": 0.94585799463308,
+   "admm_same_eigs_vs_final_near": 0.5416592490689581,
+   "admm_target_vs_final_near": 0.8506397793645482
+  },
+  {
+   "layer": 4,
+   "target_iter": 19,
+   "dual_coef": [
+    0.9143486618995667,
+    1.5394859313964844
+   ],
+   "tau": 1899.5977783203125,
+   "tau_admm": 1635.079908265578,
+   "loss_first": 0.3936497002840042,
+   "loss_last": 0.14415504336357116,
+   "sec_eig": 60.159685134887695,
+   "sec_layer": 161.72760915756226,
+   "net_vs_final_near": 0.8577946500311462,
+   "net_vs_final_all": 0.7240760843757046,
+   "net_vs_target_near": 0.9302936205551631,
+   "admm_same_eigs_vs_final_near": 0.5848312288483033,
+   "admm_target_vs_final_near": 0.9134191147221263
+  },
+  {
+   "layer": 5,
+   "target_iter": 25,
+   "dual_coef": [
+    0.6965740323066711,
+    3.2290141582489014
+   ],
+   "tau": 5516.03515625,
+   "tau_admm": 922.9599817706403,
+   "loss_first": 0.5216162830591202,
+   "loss_last": 0.09825701117515565,
+   "sec_eig": 61.13036894798279,
+   "sec_layer": 163.93562388420105,
+   "net_vs_final_near": 0.9274835465173649,
+   "net_vs_final_all": 0.831063381183035,
+   "net_vs_target_near": 0.9542202624243461,
+   "admm_same_eigs_vs_final_near": 0.6221904573532104,
+   "admm_target_vs_final_near": 0.9573358303480646
+  },
+  {
+   "layer": 6,
+   "target_iter": 32,
+   "dual_coef": [
+    0.8967739939689636,
+    1.334875464439392
+   ],
+   "tau": 622.4966430664062,
+   "tau_admm": 473.62440744766883,
+   "loss_first": 0.2854481145739555,
+   "loss_last": 0.1043465182185173,
+   "sec_eig": 64.31258392333984,
+   "sec_layer": 158.21715712547302,
+   "net_vs_final_near": 0.9311547605435924,
+   "net_vs_final_all": 0.836145023456726,
+   "net_vs_target_near": 0.9459474313598133,
+   "admm_same_eigs_vs_final_near": 0.6565639566759048,
+   "admm_target_vs_final_near": 0.9814243082197172
+  },
+  {
+   "layer": 7,
+   "target_iter": 40,
+   "dual_coef": [
+    0.5638527274131775,
+    4.39849853515625
+   ],
+   "tau": 352.6575927734375,
+   "tau_admm": 220.9492815217992,
+   "loss_first": 0.3113791823387146,
+   "loss_last": 0.10442524552345275,
+   "sec_eig": 41.93132495880127,
+   "sec_layer": 121.27787899971008,
+   "net_vs_final_near": 0.9397590995761168,
+   "net_vs_final_all": 0.8514885748398554,
+   "net_vs_target_near": 0.9460106861656173,
+   "admm_same_eigs_vs_final_near": 0.6875362387827079,
+   "admm_target_vs_final_near": 0.992321479653486
+  },
+  {
+   "layer": 8,
+   "target_iter": 50,
+   "dual_coef": [
+    0.9063072800636292,
+    1.0327117443084717
+   ],
+   "tau": 62.12253952026367,
+   "tau_admm": 85.18551279500605,
+   "loss_first": 0.26961868554353713,
+   "loss_last": 0.10543519854545594,
+   "sec_eig": 41.547510862350464,
+   "sec_layer": 149.2507779598236,
+   "net_vs_final_near": 0.9410000264657421,
+   "net_vs_final_all": 0.8535406734758344,
+   "net_vs_target_near": 0.9434055162221543,
+   "admm_same_eigs_vs_final_near": 0.717016321122413,
+   "admm_target_vs_final_near": 0.9965910691285771
+  },
+  {
+   "layer": 9,
+   "target_iter": 149,
+   "dual_coef": null,
+   "tau": 0.010806222446262836,
+   "tau_admm": 0.006799702492444863,
+   "loss_first": 0.27952399104833603,
+   "loss_last": 0.11250383257865906,
+   "sec_eig": 66.20547580718994,
+   "sec_layer": 193.54139280319214,
+   "net_vs_final_near": 0.9410578007733764,
+   "net_vs_final_all": 0.8530569274865143,
+   "net_vs_target_near": 0.9410578007733764,
+   "admm_same_eigs_vs_final_near": 0.7443444182358769,
+   "admm_target_vs_final_near": 1.0
+  }
+ ],
+ "seconds_total": 1547.960501909256
+}

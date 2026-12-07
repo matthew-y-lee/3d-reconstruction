@@ -1,0 +1,6 @@
+# ctx300_pop_W128; network full-chromosome prediction per model: mean 4.0 s (2 threads, stride 16); ADMM 30 kb: 10723 s
+method	spearman	spearman_unobs	agree1	frac1_pred	frac1_admm
+network	0.0336	0.0295	0.7128	0.1629	0.2938
+zero	0.0302	nan	0.7078	0.0031	0.2938
+pseudobulk	0.0851	0.0805	0.7176	0.0493	0.2938
+dist_pb	0.0312	0.0272	0.7172	0.0473	0.2938
