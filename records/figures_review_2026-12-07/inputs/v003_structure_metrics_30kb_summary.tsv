@@ -1,0 +1,73 @@
+# mean +- sd over cells; wilcoxon_p = paired signed-rank vs admm_masked over the same cells
+structure	n_cells	metric	mean	sd	median	wilcoxon_p_vs_admm_masked
+admm_full	19	rho_all_admm_hr	0.6071	0.1432	0.6373	0.49
+admm_full	19	rho_intra_admm_hr	0.4432	0.0461	0.4558	0.418
+admm_full	19	rho_local_admm_hr	0.3737	0.0405	0.3843	0.113
+admm_full	19	rho_long_admm_hr	0.5886	0.1395	0.6188	0.465
+admm_full	19	rho_struct_vs_admm_masked	0.7928	0.1925	0.8433	
+admm_full	19	rho_struct_long_vs_admm_masked	0.7859	0.1917	0.8359	
+admm_full	19	rel_dist_err_vs_admm_masked	0.0587	0.0571	0.0422	
+admm_full	19	rmsd_vs_admm_masked	0.5605	0.2544	0.4730	
+admm_full	19	rho_published_same_cell	0.6068	0.1453	0.6439	0.541
+admm_full	19	rho_published_other_cells_mean	0.6030	0.1466	0.6256	0.829
+admm_full	19	published_cell_specificity	0.0038	0.0425	-0.0014	0.49
+admm_full	19	failed_backbones(rho_long<0.3)	1			Cell_4
+admm_full		curvature_boundary_vs_flank	6.2616 vs 6.5368			Mann-Whitney p=0.962 (n=1662,8774)
+admm_masked	19	rho_all_admm_hr	0.6362	0.0285	0.6321	
+admm_masked	19	rho_intra_admm_hr	0.4455	0.0273	0.4506	
+admm_masked	19	rho_local_admm_hr	0.3750	0.0285	0.3698	
+admm_masked	19	rho_long_admm_hr	0.6163	0.0295	0.6122	
+admm_masked	19	rho_published_same_cell	0.6380	0.0296	0.6460	
+admm_masked	19	rho_published_other_cells_mean	0.6377	0.0395	0.6366	
+admm_masked	19	published_cell_specificity	0.0003	0.0432	-0.0063	
+admm_masked	19	failed_backbones(rho_long<0.3)	0			
+admm_masked		curvature_boundary_vs_flank	6.9502 vs 7.1130			Mann-Whitney p=0.923 (n=1662,8774)
+nn_raw_dna_pop	19	rho_all_admm_hr	0.6921	0.0307	0.7010	1.91e-05
+nn_raw_dna_pop	19	rho_intra_admm_hr	0.4361	0.0262	0.4345	0.123
+nn_raw_dna_pop	19	rho_local_admm_hr	0.3614	0.0246	0.3526	0.0124
+nn_raw_dna_pop	19	rho_long_admm_hr	0.6747	0.0324	0.6839	2.67e-05
+nn_raw_dna_pop	19	rho_struct_vs_admm_masked	0.7146	0.0413	0.7179	
+nn_raw_dna_pop	19	rho_struct_long_vs_admm_masked	0.7014	0.0433	0.7051	
+nn_raw_dna_pop	19	rel_dist_err_vs_admm_masked	0.0956	0.0129	0.0965	
+nn_raw_dna_pop	19	rmsd_vs_admm_masked	0.7376	0.0834	0.7523	
+nn_raw_dna_pop	19	rho_published_same_cell	0.7402	0.0410	0.7413	3.81e-06
+nn_raw_dna_pop	19	rho_published_other_cells_mean	0.7363	0.0186	0.7362	3.81e-06
+nn_raw_dna_pop	19	published_cell_specificity	0.0039	0.0422	-0.0010	0.709
+nn_raw_dna_pop	19	failed_backbones(rho_long<0.3)	0			
+nn_raw_dna_pop		curvature_boundary_vs_flank	11.9285 vs 12.3653			Mann-Whitney p=0.602 (n=1662,8774)
+nn_x10_conv5_pop	19	rho_all_admm_hr	0.6098	0.0337	0.6095	0.000126
+nn_x10_conv5_pop	19	rho_intra_admm_hr	0.4503	0.0297	0.4446	0.595
+nn_x10_conv5_pop	19	rho_local_admm_hr	0.3793	0.0293	0.3773	0.568
+nn_x10_conv5_pop	19	rho_long_admm_hr	0.5884	0.0349	0.5875	0.000126
+nn_x10_conv5_pop	19	rho_struct_vs_admm_masked	0.7335	0.0611	0.7143	
+nn_x10_conv5_pop	19	rho_struct_long_vs_admm_masked	0.7216	0.0638	0.7016	
+nn_x10_conv5_pop	19	rel_dist_err_vs_admm_masked	0.0714	0.0161	0.0754	
+nn_x10_conv5_pop	19	rmsd_vs_admm_masked	0.6390	0.1226	0.6304	
+nn_x10_conv5_pop	19	rho_published_same_cell	0.6384	0.0460	0.6480	0.86
+nn_x10_conv5_pop	19	rho_published_other_cells_mean	0.6235	0.0395	0.6232	0.0955
+nn_x10_conv5_pop	19	published_cell_specificity	0.0149	0.0526	0.0202	0.0955
+nn_x10_conv5_pop	19	failed_backbones(rho_long<0.3)	0			
+nn_x10_conv5_pop		curvature_boundary_vs_flank	6.6238 vs 6.7115			Mann-Whitney p=0.787 (n=1662,8774)
+admm_pipeline	19	rho_all_admm_hr	0.6163	0.1210	0.6356	0.275
+admm_pipeline	19	rho_intra_admm_hr	0.4441	0.0380	0.4475	0.595
+admm_pipeline	19	rho_local_admm_hr	0.3722	0.0241	0.3701	0.709
+admm_pipeline	19	rho_long_admm_hr	0.5977	0.1183	0.6158	0.275
+admm_pipeline	19	rho_struct_vs_admm_masked	0.8119	0.1561	0.8329	
+admm_pipeline	19	rho_struct_long_vs_admm_masked	0.8053	0.1556	0.8255	
+admm_pipeline	19	rel_dist_err_vs_admm_masked	0.0520	0.0407	0.0461	
+admm_pipeline	19	rmsd_vs_admm_masked	0.5209	0.1962	0.4834	
+admm_pipeline	19	rho_published_same_cell	0.6114	0.1195	0.6429	0.922
+admm_pipeline	19	rho_published_other_cells_mean	0.6096	0.1241	0.6272	0.768
+admm_pipeline	19	published_cell_specificity	0.0018	0.0383	0.0019	0.738
+admm_pipeline	19	failed_backbones(rho_long<0.3)	1			Cell_14
+admm_pipeline		curvature_boundary_vs_flank	6.3639 vs 6.6713			Mann-Whitney p=0.902 (n=1662,8774)
+published	19	rho_all_admm_hr	0.6353	0.0351	0.6507	0.515
+published	19	rho_intra_admm_hr	0.3118	0.0685	0.3319	3.81e-06
+published	19	rho_local_admm_hr	0.2471	0.0523	0.2616	3.81e-06
+published	19	rho_long_admm_hr	0.6145	0.0355	0.6211	0.568
+published	19	rho_struct_vs_admm_masked	0.6380	0.0296	0.6460	
+published	19	rho_struct_long_vs_admm_masked	0.6222	0.0313	0.6320	
+published	19	rel_dist_err_vs_admm_masked	0.1129	0.0163	0.1062	
+published	19	rmsd_vs_admm_masked	0.7764	0.0654	0.7657	
+published	19	failed_backbones(rho_long<0.3)	0			
+published		curvature_boundary_vs_flank	7.4152 vs 8.0900			Mann-Whitney p=1 (n=1532,8053)

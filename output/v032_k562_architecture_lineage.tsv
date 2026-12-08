@@ -1,0 +1,36 @@
+panel	family	model	metric	value	sd	note
+a	transformer	transformer	val AUROC	0.6698	0.0172	300 kb chr21, held-out cells
+a	transformer	transformer + attention-score conv	val AUROC	0.6666	0.0235	300 kb chr21, held-out cells
+a	transformer	transformer + attention-score conv + pooled input	val AUROC	0.7912	0.0084	300 kb chr21, held-out cells
+a	transformer	transformer + DNA	val AUROC	0.6743	0.0192	300 kb chr21, held-out cells
+a	transformer	transformer + DNA + pooled input	val AUROC	0.7933	0.0091	300 kb chr21, held-out cells
+a	transformer	transformer + pooled input	val AUROC	0.7912	0.0083	300 kb chr21, held-out cells
+a	step	learned ADMM step model, chained to it. 150 (fold 0)	val AUROC	0.6162	0.0000	300 kb chr21, held-out cells
+a	unrolled	unrolled ADMM network, 10 layers (best)	val AUROC	0.9708	0.0048	300 kb chr21, held-out cells
+a	transformer_x	transformer started from ADMM X_5 (best variant)	val AUROC	0.8402	0.0218	300 kb chr21, held-out cells
+a	transformer_x	transformer started from ADMM X_10 (best variant)	val AUROC	0.9385	0.0051	300 kb chr21, held-out cells
+a	transformer_x	transformer started from ADMM X_37 (best variant)	val AUROC	0.9998	0.0000	300 kb chr21, held-out cells
+a	baseline	raw input, no completion	val AUROC	0.4994	0.0000	300 kb chr21, held-out cells
+a	baseline	pseudobulk of raw input	val AUROC	0.7774	0.0000	300 kb chr21, held-out cells
+a	baseline	per-distance linear fit of raw input	val AUROC	0.7851	0.0000	300 kb chr21, held-out cells
+a	baseline	mean of training cells' ADMM maps	val AUROC	0.8016	0.0000	300 kb chr21, held-out cells
+a	baseline	ADMM stopped at 10 iterations	val AUROC	0.9259	0.0000	300 kb chr21, held-out cells
+a	baseline	ADMM stopped at 25 iterations	val AUROC	0.9924	0.0000	300 kb chr21, held-out cells
+b	transformer	windowed transformer (+ pooled input + 300 kb context)	val AUROC	0.5428	0.0000	30 kb chr21, folds 0-2, window protocol
+b	transformer	windowed transformer (+ pooled input + 300 kb context)	val Spearman unobserved	0.0323	0.0000	30 kb chr21, folds 0-2, window protocol
+b	unrolled	unrolled ADMM network, 10 layers	val AUROC	0.9882	0.0000	30 kb chr21, folds 0-2, window protocol
+b	unrolled	unrolled ADMM network, 10 layers	val Spearman unobserved	0.8528	0.0000	30 kb chr21, folds 0-2, window protocol
+b	baseline	ADMM stopped at 10 iterations	val AUROC	0.9481	0.0000	30 kb chr21, folds 0-2, window protocol
+b	baseline	ADMM stopped at 10 iterations	val Spearman unobserved	0.7137	0.0000	30 kb chr21, folds 0-2, window protocol
+b	baseline	ADMM stopped at 22 iterations	val AUROC	0.9888	0.0000	30 kb chr21, folds 0-2, window protocol
+b	baseline	ADMM stopped at 22 iterations	val Spearman unobserved	0.8633	0.0000	30 kb chr21, folds 0-2, window protocol
+b	baseline	ADMM stopped at 25 iterations	val AUROC	0.9915	0.0000	30 kb chr21, folds 0-2, window protocol
+b	baseline	ADMM stopped at 25 iterations	val Spearman unobserved	0.8794	0.0000	30 kb chr21, folds 0-2, window protocol
+c	unrolled	3 chromosomes (chr18, 19, 21), local	test chr22 near Spearman	0.7728	0.0000	val chr20 0.8771; test AUROC near nan
+c	unrolled	4 chromosomes (chr17, 18, 19, 21), cluster	test chr22 near Spearman	0.8373	0.0000	val chr20 0.9294; test AUROC near nan
+c	unrolled	4-fold CV (chr18-21), fold mean
+(open = mean of the 4 val chromosomes)	test chr22 near Spearman	0.8081	0.0000	val chr20 0.8940; test AUROC near 0.9539
+c	unrolled	final model, chr18-21, 9 layers (v012 package)	test chr22 near Spearman	0.8026	0.0000	val chr20 nan; test AUROC near 0.9519
+c	unrolled	full dataset, 20 chromosomes (chr1-19, 21)	test chr22 near Spearman	0.8093	0.0000	val chr20 0.9038; test AUROC near 0.9547
+c	baseline	ADMM stopped at 10 iterations	test chr22 near Spearman	0.5606	0.0000	val chr20 nan; test AUROC near 0.8576
+c	baseline	ADMM stopped at 22 iterations	test chr22 near Spearman	0.8445	0.0000	val chr20 nan; test AUROC near 0.9667

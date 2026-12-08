@@ -1,0 +1,7 @@
+variant,params,folds,val_loss,val_loss_sd,val_auroc,val_auroc_sd,val_spearman,val_spearman_sd,best_epoch_mean
+baseline,289798,5,1.2963,0.0853,0.6837,0.0190,0.5011,0.0226,22.0
+pop_input,302919,5,1.1988,0.0709,0.7937,0.0093,0.5787,0.0267,11.6
+pop_target,302919,5,1.0448,0.0401,0.8042,0.0076,0.6550,0.0142,3.6
+baseline:input,,,3.3501,,0.4994,,0.1900,,
+baseline:train_cell_mean,,,1.0766,,0.8016,,0.6540,,
+baseline:pseudobulk_input,,,2.3127,,0.7774,,0.6191,,

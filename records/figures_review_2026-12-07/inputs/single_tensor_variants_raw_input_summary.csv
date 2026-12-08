@@ -1,0 +1,5 @@
+variant,params,folds,val_loss,val_loss_sd,val_auroc,val_auroc_sd,val_spearman,val_spearman_sd,best_epoch_mean
+no population input,289798,5,1.2963,0.0853,0.6837,0.0190,0.5011,0.0226,22.0
++ pooled input,302919,5,1.1988,0.0709,0.7937,0.0093,0.5787,0.0267,11.6
+baseline:linear_raw,,,1.3388,,0.7851,,0.6189,,
+baseline:pseudobulk,,,2.3127,,0.7774,,0.6191,,

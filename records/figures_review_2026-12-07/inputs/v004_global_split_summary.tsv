@@ -1,0 +1,26 @@
+# global network K10 dualfit, folds [0, 1, 2]; mean over cells; vs final ADMM 30 kb
+method	fold	split	n_cells	spearman_unobs_near	spearman_unobs_all	agree1
+network	0	train	15	0.9425	0.8576	0.9903
+network	0	test	4	0.9424	0.8584	0.9905
+network	1	train	15	0.9405	0.8527	0.9901
+network	1	test	4	0.9411	0.8531	0.9898
+network	2	train	16	0.9420	0.8562	0.9902
+network	2	test	3	0.9412	0.8558	0.9903
+network	all	train	46	0.9417	0.8555	0.9902
+network	all	test	11	0.9416	0.8558	0.9902
+admm_10eig	0	train	15	0.7456	0.5721	0.9712
+admm_10eig	0	test	4	0.7460	0.5726	0.9713
+admm_10eig	1	train	15	0.7461	0.5726	0.9713
+admm_10eig	1	test	4	0.7443	0.5704	0.9707
+admm_10eig	2	train	16	0.7455	0.5722	0.9711
+admm_10eig	2	test	3	0.7470	0.5718	0.9717
+admm_10eig	all	train	46	0.7457	0.5723	0.9712
+admm_10eig	all	test	11	0.7457	0.5715	0.9712
+admm_22eig	0	train	15	0.9315	0.8503	0.9889
+admm_22eig	0	test	4	0.9321	0.8502	0.9891
+admm_22eig	1	train	15	0.9317	0.8504	0.9890
+admm_22eig	1	test	4	0.9315	0.8500	0.9886
+admm_22eig	2	train	16	0.9317	0.8502	0.9889
+admm_22eig	2	test	3	0.9314	0.8508	0.9890
+admm_22eig	all	train	46	0.9316	0.8503	0.9889
+admm_22eig	all	test	11	0.9317	0.8503	0.9889

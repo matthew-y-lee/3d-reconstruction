@@ -1,0 +1,21 @@
+# chromosome 4-fold CV over chr18,chr19,chr20,chr21; K_cv = 9 (argmax of mean val near-pair Spearman over folds); Spearman of slog on unobserved pairs vs final ADMM, mean over cells
+row	split	chrom	near	all	agree1	auroc_near	auroc_all
+fold_val_chr18	train	chr19+chr20+chr21	0.8851	0.6137	0.9921	0.9630	0.9683
+fold_val_chr18	val	chr18	0.9085	0.6065	0.9940	0.9627	0.9681
+fold_val_chr18	test	chr22	0.8076	0.6321	0.9931	0.9525	0.9560
+fold_val_chr19	train	chr18+chr20+chr21	0.9223	0.6858	0.9927	0.9699	0.9751
+fold_val_chr19	val	chr19	0.8694	0.4834	0.9964	0.9714	0.9747
+fold_val_chr19	test	chr22	0.8229	0.6540	0.9937	0.9577	0.9603
+fold_val_chr20	train	chr18+chr19+chr21	0.8679	0.5989	0.9914	0.9559	0.9618
+fold_val_chr20	val	chr20	0.8768	0.5483	0.9935	0.9559	0.9631
+fold_val_chr20	test	chr22	0.7729	0.5778	0.9924	0.9442	0.9473
+fold_val_chr21	train	chr18+chr19+chr20	0.9009	0.5637	0.9953	0.9708	0.9749
+fold_val_chr21	val	chr21	0.9212	0.8191	0.9880	0.9674	0.9723
+fold_val_chr21	test	chr22	0.8288	0.6522	0.9940	0.9612	0.9639
+cv_mean	val	all folds	0.8940	0.6143	0.9930	0.9643	0.9696
+cv_sd	val	all folds	0.0248	0.1455	0.0036	0.0067	0.0051
+fold_mean	test	chr22	0.8081	0.6290	0.9933	0.9539	0.9569
+fold_sd	test	chr22	0.0251	0.0356	0.0007	0.0074	0.0072
+final_all4_K9	test	chr22	0.8026	0.6195	0.9931	0.9519	0.9565
+admm_10it	test	chr22	0.5606	0.3551	0.9862	0.8576	0.8639
+admm_22it	test	chr22	0.8445	0.6588	0.9947	0.9667	0.9689

@@ -49,6 +49,19 @@ Figures, in `output/`:
 | `v019_fig4_admm_benchmark.png` | the ADMM-stopped-early benchmark (10 and 22/25 iterations) and why those numbers |
 | `v019_fig5_admm_in_tflamingo.png` | how ADMM builds the 300 kb backbone and 30 kb structures, and what the network changes |
 
+## K562 validation and 3D structures (v009–v042)
+
+The work after the chr18–21 model is described in [docs/K562_VALIDATION.md](docs/K562_VALIDATION.md):
+- the network trained on 20 chromosomes on a Slurm cluster;
+- 3D structures of the held-out chr22 (network vs ADMM-150);
+- 3, 4 or 20 training chromosomes compared;
+- **validation of the chr21 structures against STORM chromatin imaging and bulk Hi-C**, using the paper's protocol;
+- fine-tuning the network on the matched imaging data.
+
+In short, the networks reproduce ADMM-150's agreement with imaging and bulk Hi-C (STORM median 0.38–0.40 vs 0.42 for
+ADMM), including a network that never saw chr21. But no method is cell-specific, and genomic distance alone scores
+higher (0.60). All K562 figures, with captions, are in `output/v032_k562_figure_review.pdf`.
+
 ## Layout
 
 | path | contents |

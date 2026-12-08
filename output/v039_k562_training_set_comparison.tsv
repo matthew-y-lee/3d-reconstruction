@@ -1,0 +1,9 @@
+model	val_chr20_near	test_chr22_near	test_chr22_all	test_chr22_auroc_near	train_mean_near	train_minutes	n_train_chrom
+3 chromosomes (chr18, 19, 21)	0.8771	0.7728	0.5756	nan	0.8681	93.0433	3
+4 chromosomes (chr17, 18, 19, 21)	0.9294	0.8373	0.6446	nan	0.9040	17.3159	4
+4-fold CV, chr18-21 (fold mean; val = held-out fold)	0.8940	0.8081	0.6290	0.9539	nan	nan	3
+final chr18-21 model (9 layers)	nan	0.8026	0.6195	0.9519	nan	nan	4
+20 chromosomes (chr1-19, 21)	0.9038	0.8093	0.6105	0.9547	0.8939	222.7188	20
+ADMM-10		0.5606	0.3551	0.8576450190427669
+ADMM-22		0.8445	0.6588	0.9666574570059803
+# per-cell test chr22 near at K*: 4-chrom minus 20-chrom mean +0.0279, higher in 19/19 cells; 3-chrom minus 20-chrom mean -0.0366

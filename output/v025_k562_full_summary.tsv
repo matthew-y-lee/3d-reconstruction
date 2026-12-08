@@ -1,0 +1,8 @@
+# 10 layers trained; K* = 10
+model	split	chrom	near	all	agree1	auroc_near	auroc_all
+full_K10	train_mean	20 chroms	0.8939	0.4618	0.9930	0.9599	0.9262
+full_K10	val	chr20	0.9038	0.5759	0.9946	0.9668	0.9727
+full_K10	test	chr22	0.8093	0.6105	0.9934	0.9547	0.9578
+admm_10it	test	chr22	0.5606	0.3551	0.9862	0.8576	0.8639
+admm_22it	test	chr22	0.8445	0.6588	0.9947	0.9667	0.9689
+four_chrom_K10	test	chr22	0.8373	0.6446	0.9943

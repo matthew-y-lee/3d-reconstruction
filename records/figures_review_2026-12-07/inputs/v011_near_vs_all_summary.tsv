@@ -1,0 +1,5 @@
+chrom	pairs	predictor	spearman_unobs
+chr22	near	distance_only	0.0089
+chr22	all	distance_only	0.0021
+chr18	near	distance_only	0.0126
+chr18	all	distance_only	-0.0019

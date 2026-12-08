@@ -1,0 +1,75 @@
+## 1. GEO raw reads (GSE80006) vs input_scHiC, chr21 intra-chromosomal pairs
+  cell01_GSM2109974.txt: GEO 4445  input 4445  manifest 4445
+  cell02_GSM2109985.txt: GEO 3908  input 3908  manifest 3908
+  cell03_GSM2109990.txt: GEO 3409  input 3409  manifest 3409
+  cell04_GSM2109993.txt: GEO 3489  input 3489  manifest 3489
+  cell05_GSM2110002.txt: GEO 1915  input 1915  manifest 1915
+  cell06_GSM2110017.txt: GEO 1656  input 1656  manifest 1656
+  cell07_GSM2110018.txt: GEO 945  input 945  manifest 945
+  cell08_GSM2110026.txt: GEO 1167  input 1167  manifest 1167
+  cell09_GSM2110031.txt: GEO 644  input 644  manifest 644
+  cell10_GSM2110076.txt: GEO 53  input 53  manifest 53
+  cell11_GSM2110082.txt: GEO 23  input 23  manifest 23
+  cell12_GSM2110084.txt: GEO 9  input 9  manifest 9
+  cell13_GSM2110086.txt: GEO 11  input 11  manifest 11
+  cell14_GSM2110087.txt: GEO 14  input 14  manifest 14
+  cell15_GSM2110090.txt: GEO 8  input 8  manifest 8
+  cell16_GSM2110092.txt: GEO 7  input 7  manifest 7
+  cell17_GSM2110097.txt: GEO 9  input 9  manifest 9
+  cell18_GSM2110101.txt: GEO 36  input 36  manifest 36
+  cell19_GSM2110109.txt: GEO 8  input 8  manifest 8
+  -> all equal: True
+
+## 2. ADMM snapshot (step 150) vs pipeline output low/high_resolution.npy
+  300 kb: max |diff| = 0.000244, max relative to cell max = 4.4e-08 (float32 snapshot rounding)
+  30 kb: max |diff| = 0.00678, max relative to cell max = 5.7e-08 (float32 snapshot rounding)
+
+## 3. Completed tensor -> FLAMINGO input IF/PD (low res, all cells)
+  NaN pattern identical for all cells; max relative diff 4.9e-10 (10 significant digits written)
+
+## 4. Our Tensor-FLAMINGO structures vs published predictions/30kb/K562_snHi-C
+  Cell_1: 1125 vs 1083 beads, shared 1083; Spearman(pairwise distances) same index 0.669, best published match Cell_14 (0.801)
+  Cell_2: 1110 vs 1087 beads, shared 1083; Spearman(pairwise distances) same index 0.651, best published match Cell_11 (0.709)
+  Cell_3: 1115 vs 1092 beads, shared 1092; Spearman(pairwise distances) same index 0.630, best published match Cell_14 (0.681)
+  Cell_4: 1030 vs 1100 beads, shared 1017; Spearman(pairwise distances) same index 0.622, best published match Cell_10 (0.654)
+  Cell_5: 1065 vs 1097 beads, shared 1041; Spearman(pairwise distances) same index 0.628, best published match Cell_11 (0.701)
+  Cell_6: 1115 vs 1094 beads, shared 1084; Spearman(pairwise distances) same index 0.667, best published match Cell_15 (0.671)
+  Cell_7: 1115 vs 1093 beads, shared 1093; Spearman(pairwise distances) same index 0.642, best published match Cell_15 (0.660)
+  Cell_8: 1110 vs 1068 beads, shared 1064; Spearman(pairwise distances) same index 0.649, best published match Cell_14 (0.719)
+  Cell_9: 1115 vs 1055 beads, shared 1055; Spearman(pairwise distances) same index 0.644, best published match Cell_18 (0.702)
+  Cell_10: 1105 vs 1097 beads, shared 1077; Spearman(pairwise distances) same index 0.665, best published match Cell_11 (0.668)
+  Cell_11: 1125 vs 1077 beads, shared 1077; Spearman(pairwise distances) same index 0.658, best published match Cell_10 (0.658)
+  Cell_12: 1125 vs 1095 beads, shared 1095; Spearman(pairwise distances) same index 0.606, best published match Cell_17 (0.682)
+  Cell_13: 1125 vs 1088 beads, shared 1088; Spearman(pairwise distances) same index 0.652, best published match Cell_14 (0.715)
+  Cell_14: 1125 vs 1093 beads, shared 1093; Spearman(pairwise distances) same index 0.113, best published match Cell_6 (0.130)
+  Cell_15: 1125 vs 1094 beads, shared 1094; Spearman(pairwise distances) same index 0.645, best published match Cell_10 (0.656)
+  Cell_16: 1125 vs 690 beads, shared 690; Spearman(pairwise distances) same index 0.665, best published match Cell_10 (0.695)
+  Cell_17: 1125 vs 681 beads, shared 681; Spearman(pairwise distances) same index 0.574, best published match Cell_11 (0.664)
+  Cell_18: 1125 vs 688 beads, shared 688; Spearman(pairwise distances) same index 0.604, best published match Cell_11 (0.680)
+  Cell_19: 1125 vs 662 beads, shared 662; Spearman(pairwise distances) same index 0.644, best published match Cell_11 (0.711)
+  mean same-index rho 0.612; mean off-diagonal 0.610
+
+## 5. Density = % of the 161x161 (300 kb) matrix with IF >= 1, by ADMM time step
+cell	input_file	chr21_contacts	original	step1	step25	step50	step75	step100	step125	step150	fold_change_final	pp_increase_final
+Cell_1	cell01_GSM2109974.txt	4445	9.15	33.08	38.55	38.24	38.23	38.22	38.22	38.22	4.2	29.07
+Cell_2	cell02_GSM2109985.txt	3908	4.14	26.45	32.95	33.22	33.25	33.24	33.23	33.23	8.0	29.09
+Cell_3	cell03_GSM2109990.txt	3409	3.46	24.39	33.62	34.18	34.24	34.25	34.25	34.25	9.9	30.78
+Cell_4	cell04_GSM2109993.txt	3489	4.35	24.78	34.13	34.47	34.48	34.50	34.50	34.50	7.9	30.15
+Cell_5	cell05_GSM2110002.txt	1915	2.72	23.70	33.55	33.89	33.93	33.93	33.93	33.93	12.5	31.22
+Cell_6	cell06_GSM2110017.txt	1656	2.50	21.57	31.64	32.15	32.25	32.30	32.30	32.30	12.9	29.80
+Cell_7	cell07_GSM2110018.txt	945	2.52	18.92	29.58	30.21	30.25	30.24	30.24	30.25	12.0	27.73
+Cell_8	cell08_GSM2110026.txt	1167	1.86	19.28	30.01	30.23	30.26	30.24	30.24	30.24	16.3	28.38
+Cell_9	cell09_GSM2110031.txt	644	1.27	17.51	31.39	32.03	32.15	32.17	32.17	32.17	25.3	30.90
+Cell_10	cell10_GSM2110076.txt	53	0.05	17.82	33.07	33.61	33.67	33.66	33.66	33.66	623.3	33.61
+Cell_11	cell11_GSM2110082.txt	23	0.06	18.59	30.02	30.61	30.66	30.66	30.66	30.66	496.7	30.60
+Cell_12	cell12_GSM2110084.txt	9	0.04	17.68	30.12	30.53	30.64	30.65	30.65	30.65	794.5	30.61
+Cell_13	cell13_GSM2110086.txt	11	0.03	17.88	29.54	30.15	30.25	30.25	30.25	30.25	980.2	30.22
+Cell_14	cell14_GSM2110087.txt	14	0.01	18.01	30.03	30.47	30.55	30.55	30.55	30.55	3959.0	30.54
+Cell_15	cell15_GSM2110090.txt	8	0.01	24.15	34.31	34.35	34.36	34.35	34.35	34.35	4452.0	34.34
+Cell_16	cell16_GSM2110092.txt	7	0.03	22.52	34.63	35.03	35.06	35.07	35.07	35.07	1136.4	35.04
+Cell_17	cell17_GSM2110097.txt	9	0.02	27.69	34.81	34.92	34.96	34.97	34.98	34.98	2266.5	34.96
+Cell_18	cell18_GSM2110101.txt	36	0.00	16.31	30.42	31.18	31.26	31.23	31.22	31.22	inf	31.22
+Cell_19	cell19_GSM2110109.txt	8	0.01	18.67	29.81	30.28	30.36	30.37	30.37	30.37	3935.5	30.36
+mean_per_cell			1.70	21.53	32.22	32.62	32.67	32.68	32.68	32.68	19.3	30.98
+population_map	pooled raw / mean of completed slices		17.49	21.57	34.38	34.81	34.86	34.86	34.86	34.86	2.0	17.37
+  upper bound (only the 119 bins with any read in any cell can be filled): 54.63%
