@@ -1,0 +1,5 @@
+run	modality	n_var_features	n_pcs	resolution	n_clusters	n_clusters_res0.8	coherence	chance	ARI_vs_projection	max_abs_rho_depth_PC1_10
+paper	GAS	2000	50	1	7	6	0.34	0.192	0.027	0.81
+paper	GAD	2000	50	1.05	8	6	0.289	0.153	0.024	0.83
+rawcounts	GAS	2000	50	0.45	7	9	0.328	0.17	0.023	1
+rawcounts	GAD	2000	50	0.5	8	9	0.287	0.138	0.023	1

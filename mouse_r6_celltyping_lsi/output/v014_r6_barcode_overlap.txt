@@ -1,0 +1,5 @@
+positions 2500 (in tissue 1966); ATAC barcodes 2500; Hi-C barcodes 2500
+ATAC & positions 2500; Hi-C & positions 2500; ATAC & Hi-C 2500
+in-tissue pixels with ATAC 1966, with Hi-C 1966
+fragments per in-tissue pixel, median: ATAC 88076, Hi-C ends 107733
+Spearman(ATAC, Hi-C fragments per in-tissue pixel) = 0.998

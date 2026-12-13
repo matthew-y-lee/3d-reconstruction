@@ -1,0 +1,125 @@
+reference 17358 cells (126 subclasses), query 1966 pixels, 50779 shared genes, 9329 anchors
+
+pixels per class (median max prediction score):
+                 n median_score
+Astro-Epen     225         0.50
+CNU-HYa GABA   143         0.35
+CNU-HYa Glut    60         0.48
+CNU-LGE GABA   298         0.78
+CNU-MGE GABA    17         0.24
+CTX-CGE GABA     6         0.22
+CTX-MGE GABA    23         0.32
+HY GABA         16         0.28
+HY Glut         11         0.28
+Immune          46         0.47
+IT-ET Glut     571         0.56
+LSX GABA        87         0.41
+MB Glut          1         0.18
+NP-CT-L6b Glut 138         0.61
+OB-IMN GABA      1         0.18
+OPC-Oligo      298         0.54
+TH Glut          1         0.25
+Vascular        24         0.37
+
+top 25 subclasses:
+
+                062 STR D2 Gaba                    327 Oligo NN 
+                            280                             273 
+                319 Astro-TE NN              030 L6 CT CTX Glut 
+                            224                             179 
+      009 L2/3 IT PIR-ENTl Glut            006 L4/5 IT CTX Glut 
+                            168                             155 
+           007 L2/3 IT CTX Glut                      326 OPC NN 
+                             89                              68 
+               334 Microglia NN            111 TRS-BAC Sln Glut 
+                             63                              46 
+       071 LSX Prdm12 Zeb2 Gaba              004 L6 IT CTX Glut 
+                             37                              27 
+                318 Astro-NT NN                     330 VLMC NN 
+                             22                              21 
+   057 NDB-SI-MA-STRv Lhx8 Gaba                 061 STR D1 Gaba 
+                             20                              20 
+        072 LSX Sall3 Lmo1 Gaba                  052 Pvalb Gaba 
+                             20                              19 
+                   053 Sst Gaba      090 BST-MPN Six3 Nrgn Gaba 
+                             15                              12 
+087 MPN-MPO-LPO Lhx6 Zfhx3 Gaba     106 PVpo-VMPO-MPN Hmx2 Gaba 
+                             10                              10 
+     124 MPN-MPO-PVpo Hmx2 Glut    131 LHA-AHN-PVH Otp Trh Glut 
+                              9                               9 
+       085 SI-MPO-LPO Lhx8 Gaba 
+                              8 
+
+GAS cluster x class:
+    
+     Astro-Epen CNU-HYa GABA CNU-HYa Glut CNU-LGE GABA CNU-MGE GABA
+  A0         75           20           16           96            1
+  A1         42           19           17          129            3
+  A2         50           43           10           15            5
+  A3         16           37            9           11            3
+  A4         14           16            1           18            0
+  A5         15            7            7           29            5
+  A6         13            1            0            0            0
+    
+     CTX-CGE GABA CTX-MGE GABA HY GABA HY Glut Immune IT-ET Glut LSX GABA
+  A0            2            8       3       3     16        146       22
+  A1            0            3       5       2      6        102       21
+  A2            1            2       3       2      9        108       17
+  A3            1            6       3       2      5        118       15
+  A4            1            4       0       1      2         57        6
+  A5            0            0       2       1      3         27        5
+  A6            1            0       0       0      5         13        1
+    
+     MB Glut NP-CT-L6b Glut OB-IMN GABA OPC-Oligo TH Glut Vascular
+  A0       0             32           0       134       0        7
+  A1       1             30           0        44       1        5
+  A2       0             43           0        23       0        7
+  A3       0             14           0        23       0        0
+  A4       0              9           0         9       0        1
+  A5       0              7           1        12       0        3
+  A6       0              3           0        53       0        1
+
+GAD cluster x class:
+    
+     Astro-Epen CNU-HYa GABA CNU-HYa Glut CNU-LGE GABA CNU-MGE GABA
+  H0         56           13           11           85            0
+  H1         32           20           11           86            4
+  H2         24           26            5           49            2
+  H3         34           30            5            9            3
+  H4         23           41           10           11            5
+  H5         32            8           16           49            0
+  H6         17            1            0            0            0
+  H7          7            4            2            9            3
+    
+     CTX-CGE GABA CTX-MGE GABA HY GABA HY Glut Immune IT-ET Glut LSX GABA
+  H0            3            4       4       2     10        119       15
+  H1            0            3       5       3      8         70       17
+  H2            1            3       3       1      8         89       10
+  H3            1            1       0       0      8         84       17
+  H4            0            4       3       3      4         87       10
+  H5            0            3       1       1      1         67       15
+  H6            1            3       0       0      5         22        1
+  H7            0            2       0       1      2         33        2
+    
+     MB Glut NP-CT-L6b Glut OB-IMN GABA OPC-Oligo TH Glut Vascular
+  H0       1             35           0       113       0        6
+  H1       0             21           0        38       0        3
+  H2       0             20           0        19       1        4
+  H3       0             25           0        20       0        3
+  H4       0             10           1        23       0        2
+  H5       0             15           0        21       0        4
+  H6       0              3           0        57       0        1
+  H7       0              9           0         7       0        1
+
+reference cells per class:
+
+    Astro-Epen   CNU-HYa GABA   CNU-HYa Glut   CNU-LGE GABA   CNU-MGE GABA 
+          2361            979            591           1319            238 
+  CTX-CGE GABA   CTX-MGE GABA    DG-IMN Glut        HY GABA        HY Glut 
+           271            449             24            360            310 
+        Immune     IT-ET Glut       LSX GABA        MB Glut NP-CT-L6b Glut 
+           639           4332            912             41            934 
+    OB-CR Glut    OB-IMN GABA      OPC-Oligo         P Glut        TH Glut 
+             2             53           3129             12             10 
+      Vascular 
+           392 

@@ -151,3 +151,8 @@ The patch handles cells whose map has no off-diagonal contacts at a resolution, 
 
 Every metric is a Spearman correlation of slog(x) = sign(x)·log(1+|x|), or an AUROC, computed on entries that were
 unobserved in the input and compared against the final ADMM tensor, unless stated otherwise.
+
+## Mouse brain R6: cell typing and ATAC LSI
+
+Cell typing of Spatial-ATAC-Hi-C mouse brain R6 pixels and the ATAC LSI embedding behind the cell-type metapixels:
+see [mouse_r6_celltyping_lsi/README.md](mouse_r6_celltyping_lsi/README.md).
