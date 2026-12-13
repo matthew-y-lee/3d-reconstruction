@@ -1,0 +1,100 @@
+{
+ "stem": "v001_chr21_comparison_Cell1",
+ "fig_size": [
+  17.0,
+  11.0
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    2.085,
+    5.547300949598248,
+    6.231358024691357,
+    9.896992307622938
+   ],
+   "n_axes": 1,
+   "titles": [
+    "A  This run, Cell 1"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    4.879525043061078,
+    4.876323756188623,
+    10.785679012345678,
+    9.896992307622938
+   ],
+   "n_axes": 2,
+   "titles": [
+    "B  Published, FLAMINGO_Cell_1"
+   ],
+   "axes": [
+    1,
+    2
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    10.745864197530864,
+    5.163115581798015,
+    15.826527777777775,
+    9.78854150772394
+   ],
+   "n_axes": 2,
+   "titles": [
+    "C  Pairwise 3D distance (scaled), 1083 shared beads\nlower: this run   upper: published"
+   ],
+   "axes": [
+    3,
+    4
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    1.5984722222222223,
+    0.97277777777778,
+    15.339999999999996,
+    4.753846747930364
+   ],
+   "n_axes": 1,
+   "titles": [
+    "D  Agreement with the published chr21 structures, all 19 cells"
+   ],
+   "axes": [
+    5
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "K562 chr21, 30 kb: this Tensor-FLAMINGO run vs the published structures (chr21 only)",
+   "box": [
+    4.74625,
+    10.49,
+    12.25375,
+    10.67
+   ],
+   "size": 14.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "center",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [],
+ "overlay": null,
+ "tight_box": [
+  1.6384722222222223,
+  1.01277777777778,
+  15.786527777777776,
+  10.67
+ ]
+}

@@ -1,0 +1,100 @@
+model	n_train_chroms	K_star	split	chrom	layer	spearman_near	spearman_all
+20 chromosomes	20	10	val	chr20	1	0.3968	0.1446
+20 chromosomes	20	10	test	chr22	1	0.3040	0.1273
+20 chromosomes	20	10	train_mean	20 chroms	1	0.4334	0.1325
+20 chromosomes	20	10	val	chr20	2	0.5067	0.2197
+20 chromosomes	20	10	test	chr22	2	0.3858	0.1985
+20 chromosomes	20	10	train_mean	20 chroms	2	0.5493	0.1971
+20 chromosomes	20	10	val	chr20	3	0.6848	0.3677
+20 chromosomes	20	10	test	chr22	3	0.5727	0.3750
+20 chromosomes	20	10	train_mean	20 chroms	3	0.7064	0.3041
+20 chromosomes	20	10	val	chr20	4	0.7864	0.4628
+20 chromosomes	20	10	test	chr22	4	0.6837	0.4913
+20 chromosomes	20	10	train_mean	20 chroms	4	0.7962	0.3761
+20 chromosomes	20	10	val	chr20	5	0.7943	0.4690
+20 chromosomes	20	10	test	chr22	5	0.6931	0.4967
+20 chromosomes	20	10	train_mean	20 chroms	5	0.8033	0.3821
+20 chromosomes	20	10	val	chr20	6	0.8904	0.5675
+20 chromosomes	20	10	test	chr22	6	0.8012	0.6185
+20 chromosomes	20	10	train_mean	20 chroms	6	0.8802	0.4482
+20 chromosomes	20	10	val	chr20	7	0.8888	0.5633
+20 chromosomes	20	10	test	chr22	7	0.7942	0.6039
+20 chromosomes	20	10	train_mean	20 chroms	7	0.8792	0.4472
+20 chromosomes	20	10	val	chr20	8	0.9028	0.5781
+20 chromosomes	20	10	test	chr22	8	0.8112	0.6201
+20 chromosomes	20	10	train_mean	20 chroms	8	0.8924	0.4603
+20 chromosomes	20	10	val	chr20	9	0.9037	0.5768
+20 chromosomes	20	10	test	chr22	9	0.8095	0.6136
+20 chromosomes	20	10	train_mean	20 chroms	9	0.8937	0.4606
+20 chromosomes	20	10	val	chr20	10	0.9038	0.5759
+20 chromosomes	20	10	test	chr22	10	0.8093	0.6105
+20 chromosomes	20	10	train_mean	20 chroms	10	0.8939	0.4618
+4 chromosomes	4	10	val	chr20	1	0.3894	0.1401
+4 chromosomes	4	10	test	chr22	1	0.2955	0.1212
+4 chromosomes	4	10	train_mean	4 chroms	1	0.3871	0.1574
+4 chromosomes	4	10	val	chr20	2	0.5210	0.2308
+4 chromosomes	4	10	test	chr22	2	0.3986	0.2100
+4 chromosomes	4	10	train_mean	4 chroms	2	0.5139	0.2443
+4 chromosomes	4	10	val	chr20	3	0.6949	0.3750
+4 chromosomes	4	10	test	chr22	3	0.5798	0.3810
+4 chromosomes	4	10	train_mean	4 chroms	3	0.6800	0.3728
+4 chromosomes	4	10	val	chr20	4	0.7936	0.4700
+4 chromosomes	4	10	test	chr22	4	0.6869	0.4946
+4 chromosomes	4	10	train_mean	4 chroms	4	0.7767	0.4594
+4 chromosomes	4	10	val	chr20	5	0.7905	0.4642
+4 chromosomes	4	10	test	chr22	5	0.6809	0.4817
+4 chromosomes	4	10	train_mean	4 chroms	5	0.7735	0.4557
+4 chromosomes	4	10	val	chr20	6	0.9122	0.5920
+4 chromosomes	4	10	test	chr22	6	0.8261	0.6489
+4 chromosomes	4	10	train_mean	4 chroms	6	0.8874	0.5603
+4 chromosomes	4	10	val	chr20	7	0.9140	0.5915
+4 chromosomes	4	10	test	chr22	7	0.8240	0.6397
+4 chromosomes	4	10	train_mean	4 chroms	7	0.8887	0.5601
+4 chromosomes	4	10	val	chr20	8	0.9293	0.6078
+4 chromosomes	4	10	test	chr22	8	0.8396	0.6553
+4 chromosomes	4	10	train_mean	4 chroms	8	0.9041	0.5771
+4 chromosomes	4	10	val	chr20	9	0.9291	0.6060
+4 chromosomes	4	10	test	chr22	9	0.8376	0.6485
+4 chromosomes	4	10	train_mean	4 chroms	9	0.9037	0.5767
+4 chromosomes	4	10	val	chr20	10	0.9294	0.6053
+4 chromosomes	4	10	test	chr22	10	0.8373	0.6446
+4 chromosomes	4	10	train_mean	4 chroms	10	0.9040	0.5766
+3 chromosomes	3	10	val	chr20	1	0.3927	0.1424
+3 chromosomes	3	10	test	chr22	1	0.2991	0.1235
+3 chromosomes	3	10	train_mean	3 chroms	1	0.4084	0.1852
+3 chromosomes	3	10	val	chr20	2	0.5042	0.2196
+3 chromosomes	3	10	test	chr22	2	0.3819	0.1973
+3 chromosomes	3	10	train_mean	3 chroms	2	0.5168	0.2702
+3 chromosomes	3	10	val	chr20	3	0.6893	0.3724
+3 chromosomes	3	10	test	chr22	3	0.5803	0.3874
+3 chromosomes	3	10	train_mean	3 chroms	3	0.6933	0.4238
+3 chromosomes	3	10	val	chr20	4	0.7891	0.4670
+3 chromosomes	3	10	test	chr22	4	0.6865	0.5017
+3 chromosomes	3	10	train_mean	3 chroms	4	0.7905	0.5219
+3 chromosomes	3	10	val	chr20	5	0.8194	0.4953
+3 chromosomes	3	10	test	chr22	5	0.7200	0.5355
+3 chromosomes	3	10	train_mean	3 chroms	5	0.8177	0.5490
+3 chromosomes	3	10	val	chr20	6	0.8278	0.5026
+3 chromosomes	3	10	test	chr22	6	0.7261	0.5374
+3 chromosomes	3	10	train_mean	3 chroms	6	0.8248	0.5558
+3 chromosomes	3	10	val	chr20	7	0.8369	0.5066
+3 chromosomes	3	10	test	chr22	7	0.7337	0.5389
+3 chromosomes	3	10	train_mean	3 chroms	7	0.8339	0.5621
+3 chromosomes	3	10	val	chr20	8	0.8721	0.5442
+3 chromosomes	3	10	test	chr22	8	0.7699	0.5801
+3 chromosomes	3	10	train_mean	3 chroms	8	0.8636	0.5948
+3 chromosomes	3	10	val	chr20	9	0.8768	0.5483
+3 chromosomes	3	10	test	chr22	9	0.7729	0.5778
+3 chromosomes	3	10	train_mean	3 chroms	9	0.8679	0.5989
+3 chromosomes	3	10	val	chr20	10	0.8771	0.5480
+3 chromosomes	3	10	test	chr22	10	0.7728	0.5756
+3 chromosomes	3	10	train_mean	3 chroms	10	0.8681	0.5985
+ADMM stopped early	0		test	chr22	1	0.2291	0.0766
+ADMM stopped early	0		test	chr22	2	0.2416	0.0798
+ADMM stopped early	0		test	chr22	3	0.2699	0.0948
+ADMM stopped early	0		test	chr22	5	0.3568	0.1618
+ADMM stopped early	0		test	chr22	7	0.4428	0.2396
+ADMM stopped early	0		test	chr22	10	0.5606	0.3551
+ADMM stopped early	0		test	chr22	14	0.6865	0.4866
+ADMM stopped early	0		test	chr22	19	0.7989	0.6081
+ADMM stopped early	0		test	chr22	22	0.8445	0.6588

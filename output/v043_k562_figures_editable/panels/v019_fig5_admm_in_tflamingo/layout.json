@@ -1,0 +1,32 @@
+{
+ "stem": "v019_fig5_admm_in_tflamingo",
+ "fig_size": [
+  16.0,
+  10.5
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    1.96,
+    1.1149999999999998,
+    14.44,
+    9.28
+   ],
+   "n_axes": 1,
+   "titles": [],
+   "axes": [
+    0
+   ]
+  }
+ ],
+ "texts": [],
+ "letters": [],
+ "overlay": null,
+ "tight_box": [
+  2.0,
+  1.1549999999999998,
+  14.4,
+  9.24
+ ]
+}

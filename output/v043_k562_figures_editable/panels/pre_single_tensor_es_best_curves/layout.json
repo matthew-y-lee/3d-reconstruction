@@ -1,0 +1,226 @@
+{
+ "stem": "pre_single_tensor_es_best_curves",
+ "fig_size": [
+  14.0,
+  12.9
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    0.23454326923076932,
+    9.500619658119659,
+    4.708692581927876,
+    12.523846153846153
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation loss 1.205 \u00b1 0.071  (reference 1.339)"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    4.904077197312492,
+    9.500619658119659,
+    9.273226510009598,
+    12.523846153846153
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation auroc 0.793 \u00b1 0.009  (reference 0.785)"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    9.535918817701907,
+    9.500619658119659,
+    13.837760438091319,
+    12.523846153846153
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation spearman 0.578 \u00b1 0.027  (reference 0.619)"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    0.23346153846153853,
+    6.4223931623931625,
+    4.708692581927877,
+    9.445619658119655
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation loss 1.122 \u00b1 0.195  (reference 1.309)"
+   ],
+   "axes": [
+    3
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    4.972346428081722,
+    6.4223931623931625,
+    9.273226510009598,
+    9.445619658119655
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation auroc 0.840 \u00b1 0.023  (reference 0.848)"
+   ],
+   "axes": [
+    4
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    9.535918817701907,
+    6.4223931623931625,
+    13.837760438091319,
+    9.445619658119655
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation spearman 0.668 \u00b1 0.028  (reference 0.670)"
+   ],
+   "axes": [
+    5
+   ]
+  },
+  {
+   "file": "panel_06",
+   "box": [
+    0.16519230769230778,
+    3.3441666666666663,
+    4.708692581927876,
+    6.367393162393163
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation loss 0.617 \u00b1 0.074  (reference 0.677)"
+   ],
+   "axes": [
+    6
+   ]
+  },
+  {
+   "file": "panel_07",
+   "box": [
+    4.904077197312492,
+    3.3441666666666663,
+    9.273226510009598,
+    6.367393162393163
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation auroc 0.938 \u00b1 0.006  (reference 0.940)"
+   ],
+   "axes": [
+    7
+   ]
+  },
+  {
+   "file": "panel_08",
+   "box": [
+    9.467649586932676,
+    3.3441666666666663,
+    13.837760438091319,
+    6.367393162393163
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation spearman 0.838 \u00b1 0.015  (reference 0.838)"
+   ],
+   "axes": [
+    8
+   ]
+  },
+  {
+   "file": "panel_09",
+   "box": [
+    0.09500000000000008,
+    0.09500000000000014,
+    4.708692581927876,
+    3.289166666666666
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation loss 0.020 \u00b1 0.003  (reference 0.020)"
+   ],
+   "axes": [
+    9
+   ]
+  },
+  {
+   "file": "panel_10",
+   "box": [
+    4.763692581927876,
+    0.09500000000000014,
+    9.273226510009598,
+    3.289166666666666
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation auroc 1.000 \u00b1 0.000  (reference 1.000)"
+   ],
+   "axes": [
+    10
+   ]
+  },
+  {
+   "file": "panel_11",
+   "box": [
+    9.398418817701907,
+    0.09500000000000014,
+    13.83776043809132,
+    3.289166666666666
+   ],
+   "n_axes": 1,
+   "titles": [
+    "validation spearman 0.995 \u00b1 0.000  (reference 0.996)"
+   ],
+   "axes": [
+    11
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Best architecture per input group (adam, clip 1.0, early stopping patience 6 on held-out training cells): training vs validation per epoch (mean \u00b1 sd over 5 held-out-cell folds); target = ADMM tensor",
+   "box": [
+    0.4341346153846154,
+    12.495846153846154,
+    13.565865384615385,
+    12.642
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#191919",
+   "ha": "center",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [],
+ "overlay": null,
+ "tight_box": [
+  0.1350000000000001,
+  0.13500000000000015,
+  13.797760438091323,
+  12.642000000000001
+ ]
+}

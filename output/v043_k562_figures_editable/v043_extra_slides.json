@@ -1,0 +1,842 @@
+[
+ {
+  "title": "Part G. TADs, the STORM imaging data, and why the network matches ADMM",
+  "body": "Supplementary slides: the chr22 TAD calls behind Figure 31, how the STORM chromatin-tracing data used in Figure 33 were generated, and why the unrolled network recovers the imaging and Hi-C data as well as ADMM-150.",
+  "size": 16
+ },
+ {
+  "title": "chr22 TADs identified (test chromosome, 30 kb, hg19)",
+  "body": "**How they were called**\n- Imputed 30 kb maps of chr22 (held-out test chromosome) from ADMM-150 and from the full network, for each of the 19 cells and for the population (mean of the 19 cells).\n- Insulation score (Crane et al. 2015): mean log10(1 + IF) in a 300 kb sliding square; boundaries = local minima within ±3 bins with strength ≥ 0.1; 1,089 of 1,711 bins are mappable.\n- A TAD is the span between two consecutive boundaries; a network boundary is \"shared\" if it lies within 1 bin (30 kb) of an ADMM boundary.\n**What was found**\n- Population maps: 86 ADMM-150 boundaries and 85 network boundaries, 83 shared (98% of network boundaries; 22% expected by chance); insulation tracks correlate 0.999.\n- 91 population TADs in total: 78 found on both maps, 7 only on ADMM, 6 only on the network (full list on the next slides and in v043_chr22_tads_population.tsv).\n- Single cells: 81–96 ADMM boundaries per cell; 87–95% of network boundaries shared (chance 24%).\n- Figure 31 shows the 4.4 Mb window chr22:35.58–40.02 Mb (bins 1186–1334) with active genes.",
+  "size": 12
+ },
+ {
+  "title": "chr22 population TADs (1–23 of 91), hg19",
+  "table": [
+   [
+    "TAD",
+    "chr22 Mb",
+    "kb",
+    "ADMM-150",
+    "network",
+    "active-promoter genes (ENCODE K562)"
+   ],
+   [
+    "TAD1",
+    "17.10–17.34",
+    240,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD2",
+    "17.34–17.94",
+    600,
+    "yes",
+    "yes",
+    "HDHD5, IL17RA"
+   ],
+   [
+    "TAD3",
+    "17.94–18.27",
+    330,
+    "yes",
+    "yes",
+    "ATP6V1E1, BCL2L13, BID"
+   ],
+   [
+    "TAD4",
+    "18.27–19.32",
+    1050,
+    "—",
+    "yes",
+    "CLTCL1, DGCR2, DGCR6, LOC102724770 +2"
+   ],
+   [
+    "TAD5",
+    "18.27–19.68",
+    1410,
+    "yes",
+    "—",
+    "C22orf39, CLTCL1, DGCR2, DGCR6 +5"
+   ],
+   [
+    "TAD6",
+    "19.32–19.68",
+    360,
+    "—",
+    "yes",
+    "C22orf39, HIRA, MRPL40"
+   ],
+   [
+    "TAD7",
+    "19.68–19.92",
+    240,
+    "yes",
+    "yes",
+    "SEPTIN5"
+   ],
+   [
+    "TAD8",
+    "19.92–21.15",
+    1230,
+    "yes",
+    "yes",
+    "ARVCF, COMT, DGCR6L, DGCR8 +5"
+   ],
+   [
+    "TAD9",
+    "21.15–21.33",
+    180,
+    "yes",
+    "yes",
+    "PI4KA, SNAP29"
+   ],
+   [
+    "TAD10",
+    "21.33–22.47",
+    1140,
+    "yes",
+    "yes",
+    "HIC2, MAPK1, THAP7, UBE2L3"
+   ],
+   [
+    "TAD11",
+    "22.47–22.74",
+    270,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD12",
+    "22.74–22.89",
+    150,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD13",
+    "22.89–23.13",
+    240,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD14",
+    "23.13–24.03",
+    900,
+    "yes",
+    "yes",
+    "BCR"
+   ],
+   [
+    "TAD15",
+    "24.03–24.54",
+    510,
+    "yes",
+    "yes",
+    "CABIN1, CHCHD10, DDT, DDTL +6"
+   ],
+   [
+    "TAD16",
+    "24.54–24.96",
+    420,
+    "yes",
+    "yes",
+    "GUCD1, SNRPD3"
+   ],
+   [
+    "TAD17",
+    "24.96–25.08",
+    120,
+    "yes",
+    "—",
+    ""
+   ],
+   [
+    "TAD18",
+    "24.96–25.35",
+    390,
+    "—",
+    "yes",
+    ""
+   ],
+   [
+    "TAD19",
+    "25.08–25.35",
+    270,
+    "yes",
+    "—",
+    ""
+   ],
+   [
+    "TAD20",
+    "25.35–25.65",
+    300,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD21",
+    "25.65–26.22",
+    570,
+    "yes",
+    "yes",
+    "GRK3, LRP5L, MYO18B"
+   ],
+   [
+    "TAD22",
+    "26.22–26.70",
+    480,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD23",
+    "26.70–27.09",
+    390,
+    "yes",
+    "yes",
+    "HPS4, SRRD, TFIP11"
+   ]
+  ],
+  "col_w": [
+   0.8,
+   1.6,
+   0.7,
+   1.1,
+   1.0,
+   6.9
+  ],
+  "size": 10,
+  "notes": "Both ends within 1 bin = same TAD. Genes: K562 ChromHMM active TSS (Broad), hg19 refGene names."
+ },
+ {
+  "title": "chr22 population TADs (24–46 of 91), hg19",
+  "table": [
+   [
+    "TAD",
+    "chr22 Mb",
+    "kb",
+    "ADMM-150",
+    "network",
+    "active-promoter genes (ENCODE K562)"
+   ],
+   [
+    "TAD24",
+    "27.09–27.63",
+    540,
+    "yes",
+    "—",
+    ""
+   ],
+   [
+    "TAD25",
+    "27.09–27.72",
+    630,
+    "—",
+    "yes",
+    ""
+   ],
+   [
+    "TAD26",
+    "27.63–27.93",
+    300,
+    "yes",
+    "—",
+    ""
+   ],
+   [
+    "TAD27",
+    "27.72–27.93",
+    210,
+    "—",
+    "yes",
+    ""
+   ],
+   [
+    "TAD28",
+    "27.93–28.23",
+    300,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD29",
+    "28.23–28.83",
+    600,
+    "yes",
+    "yes",
+    "PITPNB"
+   ],
+   [
+    "TAD30",
+    "28.83–28.95",
+    120,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD31",
+    "28.95–29.16",
+    210,
+    "yes",
+    "yes",
+    "HSCB"
+   ],
+   [
+    "TAD32",
+    "29.16–29.43",
+    270,
+    "yes",
+    "yes",
+    "CCDC117, XBP1"
+   ],
+   [
+    "TAD33",
+    "29.43–29.73",
+    300,
+    "yes",
+    "yes",
+    "EWSR1, GAS2L1, RHBDD3"
+   ],
+   [
+    "TAD34",
+    "29.73–29.97",
+    240,
+    "yes",
+    "yes",
+    "AP1B1, THOC5"
+   ],
+   [
+    "TAD35",
+    "29.97–30.75",
+    780,
+    "yes",
+    "yes",
+    "NF2, UQCR10, ZMAT5"
+   ],
+   [
+    "TAD36",
+    "30.75–31.71",
+    960,
+    "yes",
+    "yes",
+    "CCDC157, LIMK2, MORC2, MTFP1 +6"
+   ],
+   [
+    "TAD37",
+    "31.71–31.92",
+    210,
+    "yes",
+    "yes",
+    "DRG1, EIF4ENIF1, SFI1"
+   ],
+   [
+    "TAD38",
+    "31.92–32.49",
+    570,
+    "yes",
+    "yes",
+    "C22orf24, DEPDC5, PISD, PRR14L +1"
+   ],
+   [
+    "TAD39",
+    "32.49–32.70",
+    210,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD40",
+    "32.70–32.82",
+    120,
+    "yes",
+    "yes",
+    "RTCB"
+   ],
+   [
+    "TAD41",
+    "32.82–33.15",
+    330,
+    "yes",
+    "yes",
+    "FBXO7"
+   ],
+   [
+    "TAD42",
+    "33.15–33.54",
+    390,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD43",
+    "33.54–33.93",
+    390,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD44",
+    "33.93–34.38",
+    450,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD45",
+    "34.38–34.80",
+    420,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD46",
+    "34.80–34.95",
+    150,
+    "yes",
+    "yes",
+    ""
+   ]
+  ],
+  "col_w": [
+   0.8,
+   1.6,
+   0.7,
+   1.1,
+   1.0,
+   6.9
+  ],
+  "size": 10,
+  "notes": "Both ends within 1 bin = same TAD. Genes: K562 ChromHMM active TSS (Broad), hg19 refGene names."
+ },
+ {
+  "title": "chr22 population TADs (47–69 of 91), hg19",
+  "table": [
+   [
+    "TAD",
+    "chr22 Mb",
+    "kb",
+    "ADMM-150",
+    "network",
+    "active-promoter genes (ENCODE K562)"
+   ],
+   [
+    "TAD47",
+    "34.95–35.13",
+    180,
+    "yes",
+    "—",
+    ""
+   ],
+   [
+    "TAD48",
+    "34.95–35.70",
+    750,
+    "—",
+    "yes",
+    "HMGXB4, TOM1"
+   ],
+   [
+    "TAD49",
+    "35.13–35.70",
+    570,
+    "yes",
+    "—",
+    "HMGXB4, TOM1"
+   ],
+   [
+    "TAD50",
+    "35.70–35.91",
+    210,
+    "yes",
+    "yes",
+    "MCM5"
+   ],
+   [
+    "TAD51",
+    "35.91–36.45",
+    540,
+    "yes",
+    "yes",
+    "APOL6"
+   ],
+   [
+    "TAD52",
+    "36.45–36.66",
+    210,
+    "yes",
+    "yes",
+    "APOL1, APOL2"
+   ],
+   [
+    "TAD53",
+    "36.66–36.90",
+    240,
+    "yes",
+    "yes",
+    "MYH9, TXN2"
+   ],
+   [
+    "TAD54",
+    "36.90–37.53",
+    630,
+    "yes",
+    "yes",
+    "EIF3D, MPST, TST"
+   ],
+   [
+    "TAD55",
+    "37.53–37.98",
+    450,
+    "yes",
+    "yes",
+    "CDC42EP1, RAC2"
+   ],
+   [
+    "TAD56",
+    "37.98–38.37",
+    390,
+    "yes",
+    "yes",
+    "ANKRD54, C22orf23, EIF3L, GCAT +4"
+   ],
+   [
+    "TAD57",
+    "38.37–38.64",
+    270,
+    "yes",
+    "yes",
+    "MAFF, PICK1, PLA2G6"
+   ],
+   [
+    "TAD58",
+    "38.64–38.94",
+    300,
+    "yes",
+    "yes",
+    "DDX17, KDELR3, TMEM184B"
+   ],
+   [
+    "TAD59",
+    "38.94–39.12",
+    180,
+    "yes",
+    "yes",
+    "CBY1, DMC1, FAM227A, GTPBP1 +2"
+   ],
+   [
+    "TAD60",
+    "39.12–39.36",
+    240,
+    "yes",
+    "yes",
+    "DNAL4, SUN2"
+   ],
+   [
+    "TAD61",
+    "39.36–39.72",
+    360,
+    "yes",
+    "yes",
+    "APOBEC3C, APOBEC3D, APOBEC3F, APOBEC3G +1"
+   ],
+   [
+    "TAD62",
+    "39.72–39.90",
+    180,
+    "yes",
+    "yes",
+    "MIEF1, TAB1"
+   ],
+   [
+    "TAD63",
+    "39.90–40.32",
+    420,
+    "yes",
+    "yes",
+    "ATF4, RPS19BP1"
+   ],
+   [
+    "TAD64",
+    "40.32–40.92",
+    600,
+    "yes",
+    "yes",
+    "ADSL, SGSM3, TNRC6B"
+   ],
+   [
+    "TAD65",
+    "40.92–41.22",
+    300,
+    "yes",
+    "yes",
+    "MRTFA, SLC25A17"
+   ],
+   [
+    "TAD66",
+    "41.22–41.67",
+    450,
+    "yes",
+    "yes",
+    "EP300, L3MBTL2, RBX1, ST13 +1"
+   ],
+   [
+    "TAD67",
+    "41.67–41.91",
+    240,
+    "yes",
+    "yes",
+    "ACO2, PHF5A, RANGAP1, TEF +1"
+   ],
+   [
+    "TAD68",
+    "41.91–42.24",
+    330,
+    "yes",
+    "yes",
+    "CCDC134, DESI1, PMM1, SNU13 +2"
+   ],
+   [
+    "TAD69",
+    "42.24–42.81",
+    570,
+    "yes",
+    "yes",
+    "CENPM, NAGA, NDUFA6, SMDT1"
+   ]
+  ],
+  "col_w": [
+   0.8,
+   1.6,
+   0.7,
+   1.1,
+   1.0,
+   6.9
+  ],
+  "size": 10,
+  "notes": "Both ends within 1 bin = same TAD. Genes: K562 ChromHMM active TSS (Broad), hg19 refGene names."
+ },
+ {
+  "title": "chr22 population TADs (70–91 of 91), hg19",
+  "table": [
+   [
+    "TAD",
+    "chr22 Mb",
+    "kb",
+    "ADMM-150",
+    "network",
+    "active-promoter genes (ENCODE K562)"
+   ],
+   [
+    "TAD70",
+    "42.81–43.02",
+    210,
+    "yes",
+    "yes",
+    "POLDIP3, RRP7A, SERHL2"
+   ],
+   [
+    "TAD71",
+    "43.02–43.14",
+    120,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD72",
+    "43.14–43.47",
+    330,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD73",
+    "43.47–44.22",
+    750,
+    "yes",
+    "yes",
+    "MCAT, TSPO"
+   ],
+   [
+    "TAD74",
+    "44.22–44.46",
+    240,
+    "yes",
+    "yes",
+    "SAMM50"
+   ],
+   [
+    "TAD75",
+    "44.46–45.00",
+    540,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD76",
+    "45.00–45.12",
+    120,
+    "yes",
+    "yes",
+    "PRR5"
+   ],
+   [
+    "TAD77",
+    "45.12–45.66",
+    540,
+    "yes",
+    "yes",
+    "NUP50"
+   ],
+   [
+    "TAD78",
+    "45.66–45.99",
+    330,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD79",
+    "45.99–46.35",
+    360,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD80",
+    "46.35–46.71",
+    360,
+    "yes",
+    "yes",
+    "CDPF1, GTSE1"
+   ],
+   [
+    "TAD81",
+    "46.71–47.13",
+    420,
+    "yes",
+    "yes",
+    "TRMU"
+   ],
+   [
+    "TAD82",
+    "47.13–47.40",
+    270,
+    "yes",
+    "yes",
+    "TBC1D22A"
+   ],
+   [
+    "TAD83",
+    "47.40–47.91",
+    510,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD84",
+    "47.91–48.51",
+    600,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD85",
+    "48.51–48.69",
+    180,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD86",
+    "48.69–48.93",
+    240,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD87",
+    "48.93–49.08",
+    150,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD88",
+    "49.08–49.35",
+    270,
+    "yes",
+    "yes",
+    ""
+   ],
+   [
+    "TAD89",
+    "49.35–50.31",
+    960,
+    "yes",
+    "yes",
+    "C22orf34"
+   ],
+   [
+    "TAD90",
+    "50.31–50.58",
+    270,
+    "yes",
+    "yes",
+    "ALG12, PIM3"
+   ],
+   [
+    "TAD91",
+    "50.58–50.91",
+    330,
+    "yes",
+    "yes",
+    "PPP6R2, SELENOO, TRABD, TUBGCP6"
+   ]
+  ],
+  "col_w": [
+   0.8,
+   1.6,
+   0.7,
+   1.1,
+   1.0,
+   6.9
+  ],
+  "size": 10,
+  "notes": "Both ends within 1 bin = same TAD. Genes: K562 ChromHMM active TSS (Broad), hg19 refGene names."
+ },
+ {
+  "title": "How the STORM optical data were generated (Bintu et al., Science 2018)",
+  "body": "**Chromatin tracing by multiplexed sequential FISH**\n- Target: a 2 Mb region of chromosome 21 (chr21:28–30 Mb, hg38; chr21:29.37–31.32 Mb in hg19) in K562 cells, divided into 65 consecutive 30 kb segments — the same 30 kb bins as the Tensor-FLAMINGO structures.\n- Oligopaint probe library: every segment is covered by its own pool of primary oligo probes, each carrying a segment-specific readout sequence.\n- Sequential imaging: in each hybridisation round one fluorescent readout probe lights up one segment; the cells are imaged in 3D, the signal is removed, and the next segment is imaged — 65 rounds trace the whole region in each cell.\n- Each spot is fitted to a 3D position with nanometre-scale precision, giving x, y, z for every 30 kb segment of every traced chromosome (one trace per chromosome copy). Super-resolution STORM images of the same region were taken to show the fine structure; the Tensor-FLAMINGO paper calls this dataset \"STORM\".\n- Segments that were not detected are missing. The public table (github.com/BogdanBintu/ChromatinImaging) has 13,997 K562 traces.\n**How it is used as a benchmark here**\n- QC as in the Tensor-FLAMINGO paper: traces with > 50% missing segments are dropped (12,119 kept). Each trace gives a 65 × 65 matrix of 3D distances.\n- STORM cells are different cells from the snHi-C cells, so each snHi-C structure is matched to the 20 traces whose distance matrices correlate best with that cell's input contacts (Spearman, contact count vs −distance), and scored by Spearman against those 20.\n- Only 9 of the 19 snHi-C cells have contacts in this region (the paper used 16), so the benchmark has 9 × 20 = 180 matched pairs.",
+  "size": 12
+ },
+ {
+  "title": "Why the network recovers the imaging and Hi-C data as well as ADMM",
+  "body": "**The network is ADMM with a learned threshold, not a black box**\n- Each of its 9–10 layers repeats one ADMM step exactly: FFT across the cells, an eigendecomposition per frequency slice, shrinkage of the eigenvalues, inverse FFT, and the dual update on the observed contacts. Only the shrinkage rule is learned (a threshold and a 16-unit MLP per layer, about 800 parameters in all).\n- Layer k is trained to reproduce ADMM's own iterate at a chosen iteration, so 9–10 layers reach what ADMM reaches in about 22 iterations, and the output stays close to the ADMM-150 tensor: Spearman 0.93 (near pairs) / 0.84 (all pairs) on chr21 for the 4-chromosome network.\n- Because the operations are those of ADMM, the network carries over to chromosomes and cells it never saw: the network trained without chr21 scores the same on chr21.\n**FLAMINGO then limits what can differ**\n- The 3D structure uses a shared 300 kb backbone, so distances between domains are fixed; the 30 kb tensor shapes only the inside of each domain. Network and ADMM structures agree at 0.80–0.81, close to ADMM against itself with another random seed (0.85).\n**Result on chr21 (Figure 33)**\n- STORM, paper protocol (median of 9 cells): ADMM-150 0.42; network 4-chrom 0.40; full 0.38; chr21 held out 0.38 (no difference, paired Wilcoxon p ≥ 0.13).\n- Bulk K562 Hi-C, Accuracy (global): 0.57 for every method; measured subset: network 0.76–0.78 vs ADMM 0.75.\n- At about 3–4 min per chromosome instead of about 2 h for ADMM-150.\n**Limits**\n- No method is cell-specific: each structure fits its own 20 matched traces only 0.01–0.03 better than other cells' sets.\n- Genomic distance alone scores higher (STORM 0.60, Hi-C 0.68).\n- Fine-tuning on the STORM data raised held-out correlation (0.19 → 0.30) mainly by smoothing toward the population map.",
+  "size": 11
+ }
+]

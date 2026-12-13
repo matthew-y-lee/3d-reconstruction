@@ -1,0 +1,162 @@
+{
+ "stem": "v035_fig2_shared_tads",
+ "fig_size": [
+  17.0,
+  12.5
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    1.968137755102041,
+    8.646138356204553,
+    4.970637755102041,
+    11.219970839197746
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 3D structure, ADMM-150 tensor\nchr22:35.58-40.02 Mb, coloured by shared TAD"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    5.463545918367347,
+    8.75314368634557,
+    8.466045918367346,
+    11.112965509056727
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 3D structure, network tensor\nchr22:35.58-40.02 Mb, coloured by shared TAD"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    8.727814234889358,
+    8.03799808429119,
+    11.810478429256136,
+    11.233333333333334
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 imputed 30 kb map (slog)"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    12.223222398154663,
+    8.03799808429119,
+    15.317487244897956,
+    11.233333333333334
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Population imputed map (mean of 19 cells)"
+   ],
+   "axes": [
+    3
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    1.6334722222222222,
+    3.436400679868399,
+    8.490796440487756,
+    7.070196151924038
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Insulation; grey lines = shared boundaries, bars = TADs"
+   ],
+   "axes": [
+    4
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    8.513316869065335,
+    4.125745437177245,
+    11.844591836734693,
+    7.070196151924038
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Boundary strength, shared (n=83, pop.)"
+   ],
+   "axes": [
+    5
+   ]
+  },
+  {
+   "file": "panel_06",
+   "box": [
+    12.045946712018138,
+    4.2770978677328,
+    15.339999999999996,
+    7.070196151924038
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Shared within 30 kb (hatched: chance)"
+   ],
+   "axes": [
+    6
+   ]
+  },
+  {
+   "file": "panel_07",
+   "box": [
+    1.4714722222222223,
+    0.9022222222222207,
+    15.34,
+    3.231740379810094
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Whole chr22 population maps (0-1.8 Mb from the diagonal); ticks = boundaries (black shared, magenta unshared)"
+   ],
+   "axes": [
+    7
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "TADs shared by the network and ADMM-150 imputed maps, K562 chr22 (held-out test chromosome)",
+   "box": [
+    3.849375,
+    12.2475,
+    13.150625,
+    12.4375
+   ],
+   "size": 15.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "center",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [],
+ "overlay": null,
+ "tight_box": [
+  1.5114722222222223,
+  0.9422222222222207,
+  15.3,
+  12.4375
+ ]
+}

@@ -6,3 +6,8 @@ data/
 *.npy
 *.npz
 X.npy
+
+# small result arrays that figures read
+!output/*.npz
+!records/**/*.npz
+output/redraw/

@@ -1,0 +1,8 @@
+source	n_bins	rho_ins_ctcf	p	rho_ins_gc	rho_ctcf_gc	partial_rho_ins_ctcf_given_gc	partial_p
+pooled_raw	106	-0.524	7.9e-09	-0.680	0.717	-0.043	0.66
+admm	106	-0.510	2.4e-08	-0.703	0.717	0.009	0.92
+nn_raw_dna_pop	106	-0.543	1.9e-09	-0.718	0.717	-0.052	0.6
+nn_x10_conv5_pop	106	-0.458	7.7e-07	-0.649	0.717	0.012	0.9
+admm_3d	106	-0.394	2.9e-05	-0.502	0.717	-0.059	0.55
+nn_raw_dna_pop_3d	106	-0.332	0.0005	-0.438	0.717	-0.053	0.59
+nn_x10_conv5_pop_3d	106	-0.284	0.0032	-0.359	0.717	-0.021	0.83

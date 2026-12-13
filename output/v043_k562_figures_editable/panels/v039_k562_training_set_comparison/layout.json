@@ -1,0 +1,299 @@
+{
+ "stem": "v039_k562_training_set_comparison",
+ "fig_size": [
+  17.0,
+  13.0
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    1.5984722222222223,
+    8.400555555555556,
+    5.955794917567992,
+    11.673333333333334
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Test chr22: near-pair Spearman"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    6.335550873907616,
+    8.400555555555556,
+    10.602921348314604,
+    11.673333333333334
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Validation chr20: near-pair Spearman"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    11.07262952559301,
+    8.400555555555556,
+    15.429952220938777,
+    11.673333333333334
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Test chr22: all-pair Spearman"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    1.5984722222222223,
+    4.681881944444442,
+    10.602921348314608,
+    7.951666666666666
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Every model at its final layer (val chr20 and test chr22)"
+   ],
+   "axes": [
+    3
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    10.99637952559301,
+    4.894444444444443,
+    15.653029877425942,
+    8.113666666666665
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Test chr22 per cell (19 cells, lines = same cell)\n4-chrom minus 20-chrom: +0.028 (higher in 19/19 cells)"
+   ],
+   "axes": [
+    4
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    1.4434722222222223,
+    1.152777777777776,
+    5.865842696629213,
+    4.23
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Chromosomes in every training set"
+   ],
+   "axes": [
+    5
+   ]
+  },
+  {
+   "file": "panel_06",
+   "box": [
+    6.180550873907616,
+    0.9032222222222204,
+    10.602921348314604,
+    4.23
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     20-chromosome model: every chromosome"
+   ],
+   "axes": [
+    6
+   ]
+  },
+  {
+   "file": "panel_07",
+   "box": [
+    10.917629525593009,
+    0.8834253472222203,
+    15.339999999999996,
+    4.23
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Generalization gap vs training cost"
+   ],
+   "axes": [
+    7
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Unrolled ADMM network trained on 3, 4 or 20 chromosomes: same validation (chr20) and test (chr22) chromosome",
+   "box": [
+    3.54375,
+    12.755,
+    13.45625,
+    12.935
+   ],
+   "size": 14.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "center",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [
+  {
+   "axes": 0,
+   "text": "a",
+   "box": [
+    2.125,
+    11.493333333333334,
+    2.305,
+    11.633333333333335
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 0
+  },
+  {
+   "axes": 1,
+   "text": "b",
+   "box": [
+    6.862078651685393,
+    11.493333333333334,
+    7.042078651685393,
+    11.633333333333335
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 1
+  },
+  {
+   "axes": 2,
+   "text": "c",
+   "box": [
+    11.599157303370786,
+    11.493333333333334,
+    11.779157303370786,
+    11.633333333333335
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 2
+  },
+  {
+   "axes": 3,
+   "text": "d",
+   "box": [
+    2.125,
+    7.7716666666666665,
+    2.305,
+    7.911666666666666
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 3
+  },
+  {
+   "axes": 4,
+   "text": "e",
+   "box": [
+    11.599157303370786,
+    7.7716666666666665,
+    11.779157303370786,
+    8.073666666666666
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 4
+  },
+  {
+   "axes": 5,
+   "text": "f",
+   "box": [
+    2.125,
+    4.05,
+    2.305,
+    4.19
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 5
+  },
+  {
+   "axes": 6,
+   "text": "g",
+   "box": [
+    6.862078651685393,
+    4.05,
+    7.042078651685393,
+    4.19
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 6
+  },
+  {
+   "axes": 7,
+   "text": "h",
+   "box": [
+    11.599157303370786,
+    4.05,
+    11.779157303370786,
+    4.19
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 7
+  }
+ ],
+ "overlay": null,
+ "tight_box": [
+  1.4834722222222223,
+  0.9234253472222205,
+  15.613029877425943,
+  12.935
+ ]
+}

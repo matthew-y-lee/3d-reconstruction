@@ -19,7 +19,7 @@ The scripts keep the `vNNN_` names they have in the working Tensor-FLAMINGO tree
 
 The scripts are SLURM jobs written for the Columbia Insomnia cluster. Submit them from a working directory `$WORK` that
 contains this repository checked out as `$WORK/Tensor-FLAMINGO`, so script paths resolve as
-`$WORK/Tensor-FLAMINGO/scripts/...`. If you run from this folder, copy `scripts/` there or change the paths. Data
+`$WORK/Tensor-FLAMINGO/scripts/...` (all scripts, K562 and mouse, are in the top-level `scripts/`). Data
 goes to `$WORK/data/` and results to `$WORK/out/`.
 
 | step | script | does | analysis |
@@ -49,7 +49,7 @@ python v023_metapixels.py --atac $WORK/out/v021_r6_atac_bins \
 Shortcut: `output/v017_r6_pixel_celltypes.tsv` is the step 7 result. With it and the GEO ATAC fragment file, you can
 run steps 8–10 without redoing the cell typing.
 
-## Included outputs (`output/`)
+## Included outputs (top-level `output/`)
 
 | file | from step | used by |
 |---|---|---|

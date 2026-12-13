@@ -1,0 +1,76 @@
+{
+ "stem": "pre_single_tensor_extra_vs_none",
+ "fig_size": [
+  15.0,
+  4.8
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    0.09499999999999986,
+    0.09499999999999992,
+    5.919551007337301,
+    4.254615384615384
+   ],
+   "n_axes": 1,
+   "titles": [],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    6.0397009920578455,
+    0.09560096153846145,
+    10.41179473443788,
+    4.254615384615384
+   ],
+   "n_axes": 1,
+   "titles": [],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    10.467659865198122,
+    0.09560096153846145,
+    14.905,
+    4.254615384615384
+   ],
+   "n_axes": 1,
+   "titles": [],
+   "axes": [
+    2
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Does adding the complete Colab dataset help? Validation at the early-stopping epoch, mean \u00b1 sd over 5 held-out-cell folds\n(small dots = folds; number at right = change with extra data)",
+   "box": [
+    3.363942307692308,
+    4.388615384615385,
+    11.636057692307693,
+    4.704
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#191919",
+   "ha": "center",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [],
+ "overlay": null,
+ "tight_box": [
+  0.13499999999999987,
+  0.13499999999999993,
+  14.865000000000002,
+  4.704
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "stem": "pre_single_tensor_reg_grid",
+ "fig_size": [
+  15.0,
+  7.6
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    0.09608173076923085,
+    3.6869230769230765,
+    3.8408593750000004,
+    7.2238461538461545
+   ],
+   "n_axes": 2,
+   "titles": [
+    "val loss (lower better)"
+   ],
+   "axes": [
+    0,
+    8
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    4.033359375,
+    3.6869230769230765,
+    7.596213942307692,
+    7.223245192307693
+   ],
+   "n_axes": 2,
+   "titles": [
+    "val AUROC"
+   ],
+   "axes": [
+    1,
+    9
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    7.721406249999999,
+    3.6869230769230765,
+    11.215991586538461,
+    7.223245192307693
+   ],
+   "n_axes": 2,
+   "titles": [
+    "val Spearman"
+   ],
+   "axes": [
+    2,
+    10
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    11.409453125,
+    3.6869230769230765,
+    14.905,
+    7.2238461538461545
+   ],
+   "n_axes": 2,
+   "titles": [
+    "val \u2212 train loss at selected epoch"
+   ],
+   "axes": [
+    3,
+    11
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    0.09500000000000008,
+    0.0949999999999997,
+    3.8418209134615386,
+    3.6319230769230773
+   ],
+   "n_axes": 2,
+   "titles": [
+    "val loss (lower better)"
+   ],
+   "axes": [
+    4,
+    12
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    4.033359375,
+    0.0949999999999997,
+    7.66640625,
+    3.6313221153846156
+   ],
+   "n_axes": 2,
+   "titles": [
+    "val AUROC"
+   ],
+   "axes": [
+    5,
+    13
+   ]
+  },
+  {
+   "file": "panel_06",
+   "box": [
+    7.721406249999999,
+    0.0949999999999997,
+    11.28522235576923,
+    3.6313221153846156
+   ],
+   "n_axes": 2,
+   "titles": [
+    "val Spearman"
+   ],
+   "axes": [
+    6,
+    14
+   ]
+  },
+  {
+   "file": "panel_07",
+   "box": [
+    11.409453125,
+    0.0949999999999997,
+    14.903076923076922,
+    3.6319230769230773
+   ],
+   "n_axes": 2,
+   "titles": [
+    "val \u2212 train loss at selected epoch"
+   ],
+   "axes": [
+    7,
+    15
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Dropout \u00d7 weight decay, best architecture per group: validation metrics at the early-stopping epoch (mean over 5 held-out-cell folds)",
+   "box": [
+    3.051442307692308,
+    7.301846153846154,
+    11.948557692307693,
+    7.448
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#191919",
+   "ha": "center",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [],
+ "overlay": null,
+ "tight_box": [
+  0.1350000000000001,
+  0.1349999999999997,
+  14.865000000000002,
+  7.448
+ ]
+}

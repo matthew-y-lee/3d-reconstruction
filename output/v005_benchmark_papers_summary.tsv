@@ -1,0 +1,92 @@
+# STORM QC cells 12119/13997; STORM-matched snHi-C cells [1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 14, 15, 16, 17, 18, 19]; bulk Arrowhead chr21 boundaries 132; HiCCUPS chr21 loops 60
+# median and mean over cells; wilcoxon_p = paired signed-rank vs admm_masked; paper (Tensor-FLAMINGO, K562 30 kb): storm_matched median 0.56, storm_n_support mean 73
+structure	metric	n	median	mean	wilcoxon_p_vs_admm_masked
+admm_full	storm_matched	17	0.3138	0.2830	0.159
+admm_full	storm_matched_other	17	0.3158	0.2922	0.579
+admm_full	storm_matched_specificity	17	-0.0091	-0.0092	0.132
+admm_full	storm_n_support	19	0.0000	0.3158	1
+admm_full	storm_median_rho_all	19	0.3060	0.2857	0.738
+admm_full	acc_global	19	0.5698	0.5411	0.0108
+admm_full	acc_measured	17	0.7523	0.7427	0.644
+admm_full	acc_global_gt10	19	0.5427	0.5136	0.0124
+admm_full	acc_measured_gt10	17	0.4230	0.4509	0.431
+admm_full	loop_anchor_percentile	19	0.4818	0.4842	0.441
+admm_full	loop_anchor_percentile_per_loop	60	0.4680	0.4833	one-sample Wilcoxon vs 0.5 p=0.266
+admm_full	curvature_arrow_boundary_vs_flank	2452,9103	0.9746 vs 1.0065		two-sided p=0.188; boundary<flank p=0.094
+admm_full	curvature_admm_hr_boundary_vs_flank	1662,8774	0.9780 vs 1.0285		two-sided p=0.0844; boundary<flank p=0.0422
+admm_masked	storm_matched	17	0.3104	0.3129	
+admm_masked	storm_matched_other	17	0.3116	0.3146	
+admm_masked	storm_matched_specificity	17	-0.0115	-0.0017	
+admm_masked	storm_n_support	19	0.0000	0.1053	
+admm_masked	storm_median_rho_all	19	0.3004	0.3053	
+admm_masked	acc_global	19	0.5807	0.5797	
+admm_masked	acc_measured	17	0.7564	0.7633	
+admm_masked	acc_global_gt10	19	0.5533	0.5506	
+admm_masked	acc_measured_gt10	17	0.4392	0.4825	
+admm_masked	loop_anchor_percentile	19	0.4899	0.4881	
+admm_masked	loop_anchor_percentile_per_loop	60	0.4790	0.4874	one-sample Wilcoxon vs 0.5 p=0.385
+admm_masked	curvature_arrow_boundary_vs_flank	2452,9103	0.9826 vs 1.0027		two-sided p=0.864; boundary<flank p=0.432
+admm_masked	curvature_admm_hr_boundary_vs_flank	1662,8774	0.9773 vs 1.0041		two-sided p=0.136; boundary<flank p=0.068
+nn_raw_dna_pop	storm_matched	17	0.3420	0.3492	0.109
+nn_raw_dna_pop	storm_matched_other	17	0.3331	0.3445	0.0448
+nn_raw_dna_pop	storm_matched_specificity	17	-0.0020	0.0047	0.579
+nn_raw_dna_pop	storm_n_support	19	0.0000	2.5789	0.0277
+nn_raw_dna_pop	storm_median_rho_all	19	0.3437	0.3472	0.0204
+nn_raw_dna_pop	acc_global	19	0.6685	0.6629	3.81e-06
+nn_raw_dna_pop	acc_measured	17	0.7821	0.7881	0.0395
+nn_raw_dna_pop	acc_global_gt10	19	0.6442	0.6382	3.81e-06
+nn_raw_dna_pop	acc_measured_gt10	17	0.5756	0.5853	0.00107
+nn_raw_dna_pop	loop_anchor_percentile	19	0.5283	0.5311	0.00141
+nn_raw_dna_pop	loop_anchor_percentile_per_loop	60	0.5223	0.5301	one-sample Wilcoxon vs 0.5 p=0.328
+nn_raw_dna_pop	curvature_arrow_boundary_vs_flank	2452,9103	1.0000 vs 0.9991		two-sided p=0.533; boundary<flank p=0.266
+nn_raw_dna_pop	curvature_admm_hr_boundary_vs_flank	1662,8774	0.9989 vs 1.0158		two-sided p=0.838; boundary<flank p=0.419
+nn_x10_conv5_pop	storm_matched	17	0.2888	0.2756	0.109
+nn_x10_conv5_pop	storm_matched_other	17	0.2831	0.2761	0.109
+nn_x10_conv5_pop	storm_matched_specificity	17	-0.0010	-0.0005	0.854
+nn_x10_conv5_pop	storm_n_support	19	0.0000	0.0000	0.157
+nn_x10_conv5_pop	storm_median_rho_all	19	0.2980	0.2794	0.541
+nn_x10_conv5_pop	acc_global	19	0.5587	0.5606	0.0204
+nn_x10_conv5_pop	acc_measured	17	0.7589	0.7664	0.927
+nn_x10_conv5_pop	acc_global_gt10	19	0.5296	0.5303	0.0204
+nn_x10_conv5_pop	acc_measured_gt10	17	0.4556	0.4830	0.927
+nn_x10_conv5_pop	loop_anchor_percentile	19	0.4937	0.4912	0.709
+nn_x10_conv5_pop	loop_anchor_percentile_per_loop	60	0.4747	0.4909	one-sample Wilcoxon vs 0.5 p=0.546
+nn_x10_conv5_pop	curvature_arrow_boundary_vs_flank	2452,9103	0.9844 vs 1.0183		two-sided p=0.0425; boundary<flank p=0.0212
+nn_x10_conv5_pop	curvature_admm_hr_boundary_vs_flank	1662,8774	1.0042 vs 1.0241		two-sided p=0.419; boundary<flank p=0.209
+admm_pipeline	storm_matched	17	0.2769	0.2882	0.132
+admm_pipeline	storm_matched_other	17	0.3114	0.2984	0.329
+admm_pipeline	storm_matched_specificity	17	0.0121	-0.0102	0.0305
+admm_pipeline	storm_n_support	19	0.0000	0.2105	1
+admm_pipeline	storm_median_rho_all	19	0.2991	0.2867	0.156
+admm_pipeline	acc_global	19	0.5721	0.5486	0.00945
+admm_pipeline	acc_measured	17	0.7461	0.7456	0.747
+admm_pipeline	acc_global_gt10	19	0.5424	0.5209	0.00823
+admm_pipeline	acc_measured_gt10	17	0.4204	0.4465	0.306
+admm_pipeline	loop_anchor_percentile	19	0.4791	0.4836	0.515
+admm_pipeline	loop_anchor_percentile_per_loop	60	0.4835	0.4825	one-sample Wilcoxon vs 0.5 p=0.306
+admm_pipeline	curvature_arrow_boundary_vs_flank	2452,9103	0.9943 vs 1.0082		two-sided p=0.285; boundary<flank p=0.143
+admm_pipeline	curvature_admm_hr_boundary_vs_flank	1662,8774	0.9713 vs 1.0107		two-sided p=0.182; boundary<flank p=0.0909
+published	storm_matched	17	0.1235	0.1419	1.53e-05
+published	storm_matched_other	17	0.1183	0.1425	1.53e-05
+published	storm_matched_specificity	17	0.0039	-0.0006	0.89
+published	storm_n_support	19	0.0000	0.0000	0.157
+published	storm_median_rho_all	19	0.1353	0.1435	3.81e-06
+published	acc_global	19	0.5829	0.5810	0.709
+published	acc_measured	17	0.6211	0.6542	0.00168
+published	acc_global_gt10	19	0.5604	0.5554	0.568
+published	acc_measured_gt10	17	0.4753	0.4726	0.517
+published	loop_anchor_percentile	19	0.4854	0.4878	0.798
+published	loop_anchor_percentile_per_loop	60	0.4769	0.4856	one-sample Wilcoxon vs 0.5 p=0.41
+published	curvature_arrow_boundary_vs_flank	2153,8020	0.9516 vs 1.0372		two-sided p=4.56e-05; boundary<flank p=2.28e-05
+published	curvature_admm_hr_boundary_vs_flank	1532,8053	0.9161 vs 1.0253		two-sided p=8.65e-06; boundary<flank p=4.32e-06
+genomic	storm_matched	17	0.4785	0.4790	1.53e-05
+genomic	storm_matched_other	17	0.4791	0.4790	1.53e-05
+genomic	storm_matched_specificity	17	-0.0006	-0.0000	0.927
+genomic	storm_n_support	19	131.0000	131.0000	2.86e-05
+genomic	storm_median_rho_all	19	0.4781	0.4781	3.81e-06
+genomic	acc_global	19	0.6784	0.6784	3.81e-06
+genomic	acc_measured	17	0.9661	0.9633	1.53e-05
+genomic	acc_global_gt10	19	0.6517	0.6517	3.81e-06
+genomic	acc_measured_gt10	17	0.8776	0.8800	1.53e-05
+genomic	loop_anchor_percentile	19	0.5000	0.5000	0.156
+genomic	loop_anchor_percentile_per_loop	60	0.5000	0.5000	one-sample Wilcoxon vs 0.5 p=nan

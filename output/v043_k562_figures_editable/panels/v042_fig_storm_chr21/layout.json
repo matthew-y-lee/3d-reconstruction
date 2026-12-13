@@ -1,0 +1,426 @@
+{
+ "stem": "v042_fig_storm_chr21",
+ "fig_size": [
+  18.0,
+  18.5
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    1.6883159722222223,
+    13.904181756590292,
+    5.1234134615384574,
+    17.450792867701402
+   ],
+   "n_axes": 1,
+   "titles": [
+    "STORM median\n(12119 imaged cells)"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    5.580277777777778,
+    13.904181756590292,
+    8.835913461538457,
+    17.598167867701402
+   ],
+   "n_axes": 1,
+   "titles": [
+    "ADMM-150\n(median of 19 structures)\nvs STORM: \u03c1 0.83, separation-corrected 0.16"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    9.29277777777778,
+    13.904181756590292,
+    12.548413461538457,
+    17.455480367701405
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Net 4-chrom\nvs STORM: \u03c1 0.84, separation-corrected 0.18"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    13.00527777777778,
+    13.904181756590292,
+    16.260913461538458,
+    17.455480367701405
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Net full\nvs STORM: \u03c1 0.85, separation-corrected 0.14"
+   ],
+   "axes": [
+    3
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    1.6015659722222222,
+    9.485414141414143,
+    8.94211038961039,
+    13.036385924796749
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     STORM, paper protocol: 9 snHi-C cells x 20 matched imaged cells (medians above)"
+   ],
+   "axes": [
+    4
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    9.164565972222224,
+    9.485414141414143,
+    16.24,
+    13.036385924796749
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     All (structure, matched cell) pairs; three matching variants"
+   ],
+   "axes": [
+    5
+   ]
+  },
+  {
+   "file": "panel_06",
+   "box": [
+    1.6470034722222222,
+    4.836073391245267,
+    5.1025,
+    8.59719696969697
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Bulk Hi-C, Accuracy (global)"
+   ],
+   "axes": [
+    6
+   ]
+  },
+  {
+   "file": "panel_07",
+   "box": [
+    5.359409722222223,
+    4.836073391245267,
+    8.84375,
+    8.60110321969697
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Bulk Hi-C, Accuracy (measured subset), 11 cells"
+   ],
+   "axes": [
+    7
+   ]
+  },
+  {
+   "file": "panel_08",
+   "box": [
+    8.990659722222224,
+    4.836073391245267,
+    12.5275,
+    8.60110321969697
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     STORM median, separation removed"
+   ],
+   "axes": [
+    8
+   ]
+  },
+  {
+   "file": "panel_09",
+   "box": [
+    12.784503472222223,
+    4.836073391245267,
+    16.24,
+    8.60110321969697
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Structure vs its ADMM target (region)"
+   ],
+   "axes": [
+    9
+   ]
+  },
+  {
+   "file": "panel_10",
+   "box": [
+    1.9378819444444446,
+    1.1782002400680205,
+    4.912180451127819,
+    4.043714024529173
+   ],
+   "n_axes": 1,
+   "titles": [
+    "best-matched STORM cell"
+   ],
+   "axes": [
+    10
+   ]
+  },
+  {
+   "file": "panel_11",
+   "box": [
+    5.041954887218044,
+    1.1782002400680205,
+    7.744135338345863,
+    4.1597140245291735
+   ],
+   "n_axes": 1,
+   "titles": [
+    "ADMM-150\nmatched 0.42"
+   ],
+   "axes": [
+    11
+   ]
+  },
+  {
+   "file": "panel_12",
+   "box": [
+    7.873909774436089,
+    1.1782002400680205,
+    10.57609022556391,
+    4.1597140245291735
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Net 4-chrom\nmatched 0.40"
+   ],
+   "axes": [
+    12
+   ]
+  },
+  {
+   "file": "panel_13",
+   "box": [
+    10.705864661654134,
+    1.1782002400680205,
+    13.40804511278195,
+    4.1597140245291735
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Net full\nmatched 0.40"
+   ],
+   "axes": [
+    13
+   ]
+  },
+  {
+   "file": "panel_14",
+   "box": [
+    13.537819548872179,
+    1.1782002400680205,
+    16.24,
+    4.1597140245291735
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Net chr21 held out\nmatched 0.42"
+   ],
+   "axes": [
+    14
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Structure Cell_4 is degenerate in every method (its input, raw Cell_12, has 8 chr21 contacts; shared 300 kb backbone): the near-zero points in d.",
+   "box": [
+    5.4325,
+    0.6275,
+    12.5675,
+    0.72796875
+   ],
+   "size": 8.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "center",
+   "rotation": 0.0
+  },
+  {
+   "text": "K562 chr21:29.37-31.32 Mb (hg19): 30 kb Tensor-FLAMINGO structures vs Bintu et al. 2018 STORM traces.\nchr21 is a training chromosome of the 4-chrom and full networks; held out from the green one.",
+   "box": [
+    5.340625,
+    17.643,
+    12.659375,
+    17.945
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "center",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [
+  {
+   "axes": 0,
+   "text": "a",
+   "box": [
+    1.6883159722222223,
+    17.250792867701403,
+    1.8883159722222222,
+    17.450792867701402
+   ],
+   "size": 10.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 0
+  },
+  {
+   "axes": 4,
+   "text": "b",
+   "box": [
+    2.25,
+    12.87247967479675,
+    2.43,
+    12.99638592479675
+   ],
+   "size": 9.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 4
+  },
+  {
+   "axes": 5,
+   "text": "c",
+   "box": [
+    9.675,
+    12.87247967479675,
+    9.855,
+    12.99638592479675
+   ],
+   "size": 9.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 5
+  },
+  {
+   "axes": 6,
+   "text": "d",
+   "box": [
+    2.25,
+    8.437196969696972,
+    2.43,
+    8.557196969696971
+   ],
+   "size": 9.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 6
+  },
+  {
+   "axes": 7,
+   "text": "e",
+   "box": [
+    5.9625,
+    8.437196969696972,
+    6.1425,
+    8.561103219696971
+   ],
+   "size": 9.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 7
+  },
+  {
+   "axes": 8,
+   "text": "f",
+   "box": [
+    9.675,
+    8.437196969696972,
+    9.855,
+    8.561103219696971
+   ],
+   "size": 9.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 8
+  },
+  {
+   "axes": 9,
+   "text": "g",
+   "box": [
+    13.3875,
+    8.437196969696972,
+    13.567499999999999,
+    8.561103219696971
+   ],
+   "size": 9.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 9
+  },
+  {
+   "axes": 10,
+   "text": "h",
+   "box": [
+    1.9378819444444446,
+    3.8437140245291728,
+    2.1378819444444446,
+    4.043714024529173
+   ],
+   "size": 9.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 10
+  }
+ ],
+ "overlay": null,
+ "tight_box": [
+  1.6415659722222222,
+  0.6275000000000001,
+  16.22091346153846,
+  17.945
+ ]
+}

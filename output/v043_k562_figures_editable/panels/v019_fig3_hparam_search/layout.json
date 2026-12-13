@@ -1,0 +1,379 @@
+{
+ "stem": "v019_fig3_hparam_search",
+ "fig_size": [
+  17.0,
+  13.0
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    1.6333159722222224,
+    8.373011695906435,
+    6.911875000000001,
+    11.673333333333334
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     30 kb chr21: successive designs, per layer"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    7.255972222222224,
+    8.373011695906435,
+    12.530625,
+    11.673333333333334
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     depth chosen by 4-fold chromosome CV (30 kb)"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    13.322500000000003,
+    8.765789473684212,
+    15.690000000000001,
+    11.673333333333334
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     design steps (held-out score)"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    1.4245347222222222,
+    4.786672514619884,
+    4.1025,
+    7.609122807017545
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     spectral rule"
+   ],
+   "axes": [
+    3
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    4.552152777777779,
+    4.890672514619884,
+    6.911875000000002,
+    7.609122807017545
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     learning rate"
+   ],
+   "axes": [
+    4
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    7.36152777777778,
+    4.890672514619884,
+    9.72125,
+    7.609122807017545
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Adam steps per layer"
+   ],
+   "axes": [
+    5
+   ]
+  },
+  {
+   "file": "panel_06",
+   "box": [
+    10.170902777777782,
+    4.786672514619884,
+    12.530625,
+    7.609122807017545
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     dual update"
+   ],
+   "axes": [
+    6
+   ]
+  },
+  {
+   "file": "panel_07",
+   "box": [
+    12.980277777777781,
+    4.786672514619884,
+    15.340000000000002,
+    7.609122807017545
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     layer schedule"
+   ],
+   "axes": [
+    7
+   ]
+  },
+  {
+   "file": "panel_08",
+   "box": [
+    1.5672222222222223,
+    0.9972222222222233,
+    6.911875000000001,
+    3.9212280701754403
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     per-layer validation AUROC for each layer schedule"
+   ],
+   "axes": [
+    8
+   ]
+  },
+  {
+   "file": "panel_09",
+   "box": [
+    7.224756206597224,
+    0.9193159722222232,
+    12.530625,
+    3.9212280701754403
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     300 kb: learned thresholds, all folds"
+   ],
+   "axes": [
+    9
+   ]
+  },
+  {
+   "file": "panel_10",
+   "box": [
+    13.322500000000003,
+    1.390000000000001,
+    15.961250000000001,
+    3.7278947368421065
+   ],
+   "n_axes": 1,
+   "titles": [],
+   "axes": [
+    10
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "How the unrolled architecture was found: hyperparameters varied during the unfolding",
+   "box": [
+    0.17,
+    12.58921875,
+    6.78375,
+    12.74
+   ],
+   "size": 12.5,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [
+  {
+   "axes": 0,
+   "text": "a",
+   "box": [
+    2.125,
+    11.493333333333334,
+    2.305,
+    11.633333333333335
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 0
+  },
+  {
+   "axes": 1,
+   "text": "b",
+   "box": [
+    7.743750000000001,
+    11.493333333333334,
+    7.923750000000001,
+    11.633333333333335
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 1
+  },
+  {
+   "axes": 2,
+   "text": "c",
+   "box": [
+    13.362500000000002,
+    11.493333333333334,
+    13.542500000000002,
+    11.633333333333335
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 2
+  },
+  {
+   "axes": 3,
+   "text": "d",
+   "box": [
+    2.125,
+    7.429122807017546,
+    2.305,
+    7.569122807017545
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 3
+  },
+  {
+   "axes": 4,
+   "text": "e",
+   "box": [
+    4.934375,
+    7.429122807017546,
+    5.114375,
+    7.569122807017545
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 4
+  },
+  {
+   "axes": 5,
+   "text": "f",
+   "box": [
+    7.743750000000001,
+    7.429122807017546,
+    7.923750000000001,
+    7.569122807017545
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 5
+  },
+  {
+   "axes": 6,
+   "text": "g",
+   "box": [
+    10.553125000000001,
+    7.429122807017546,
+    10.733125000000001,
+    7.569122807017545
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 6
+  },
+  {
+   "axes": 7,
+   "text": "h",
+   "box": [
+    13.362500000000002,
+    7.429122807017546,
+    13.542500000000002,
+    7.569122807017545
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 7
+  },
+  {
+   "axes": 8,
+   "text": "i",
+   "box": [
+    2.125,
+    3.74122807017544,
+    2.305,
+    3.8812280701754402
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 8
+  },
+  {
+   "axes": 9,
+   "text": "j",
+   "box": [
+    7.743750000000001,
+    3.74122807017544,
+    7.923750000000001,
+    3.8812280701754402
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 9
+  }
+ ],
+ "overlay": null,
+ "tight_box": [
+  0.17,
+  0.9593159722222232,
+  15.921250000000002,
+  12.74
+ ]
+}

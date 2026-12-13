@@ -1,0 +1,134 @@
+{
+ "stem": "v032_k562_architecture_lineage",
+ "fig_size": [
+  16.0,
+  11.5
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    -0.680277777777778,
+    5.25566854609929,
+    14.440000000000003,
+    10.343333333333332
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     300 kb chr21: every architecture on the same folds, windows and scorer"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    -0.8344444444444447,
+    0.9208333333333331,
+    6.772824427480916,
+    4.502801418439716
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     30 kb chr21: windowed transformer vs unrolled network"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    7.296064461407973,
+    0.6881365248226948,
+    14.440000000000003,
+    4.502801418439716
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     30 kb, held-out chromosomes: unrolled network by training set"
+   ],
+   "axes": [
+    2
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "K562 Tensor-FLAMINGO surrogates: every architecture tried, against baselines and the best model",
+   "box": [
+    0.16,
+    11.116666666666667,
+    7.493333333333333,
+    11.27
+   ],
+   "size": 12.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#191919",
+   "ha": "left",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [
+  {
+   "axes": 0,
+   "text": "a",
+   "box": [
+    2.0,
+    10.176666666666666,
+    2.18,
+    10.303333333333333
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#191919",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 0
+  },
+  {
+   "axes": 1,
+   "text": "b",
+   "box": [
+    2.0,
+    4.336134751773049,
+    2.18,
+    4.462801418439716
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#191919",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 1
+  },
+  {
+   "axes": 2,
+   "text": "c",
+   "box": [
+    9.667175572519085,
+    4.336134751773049,
+    9.847175572519085,
+    4.462801418439716
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#191919",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 2
+  }
+ ],
+ "overlay": null,
+ "tight_box": [
+  -0.7944444444444446,
+  0.7281365248226949,
+  14.400000000000004,
+  11.270000000000001
+ ]
+}

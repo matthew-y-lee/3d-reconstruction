@@ -1,0 +1,66 @@
+{
+ "stem": "v011_near_vs_all_by_band",
+ "fig_size": [
+  13.0,
+  4.4
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    0.11000000000000013,
+    0.10999999999999993,
+    6.652431990358127,
+    4.0
+   ],
+   "n_axes": 1,
+   "titles": [
+    "chr22 (test)"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    6.753020833333333,
+    0.10999999999999993,
+    12.857536157024796,
+    4.0
+   ],
+   "n_axes": 1,
+   "titles": [
+    "chr18 (train)"
+   ],
+   "axes": [
+    1
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Within-band Spearman of slog values on unobserved pairs (mean over cells)",
+   "box": [
+    0.13,
+    4.172000000000001,
+    5.31625,
+    4.312
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [],
+ "overlay": null,
+ "tight_box": [
+  0.13,
+  0.14999999999999994,
+  12.817536157024797,
+  4.312
+ ]
+}

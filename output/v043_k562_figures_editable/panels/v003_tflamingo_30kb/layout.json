@@ -1,0 +1,277 @@
+{
+ "stem": "v003_tflamingo_30kb",
+ "fig_size": [
+  17.0,
+  19.0
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    1.8491843869908795,
+    12.678722309335296,
+    6.022337077655584,
+    16.953333333333333
+   ],
+   "n_axes": 1,
+   "titles": [
+    "ADMM 30 kb map (population)"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    6.636027821334315,
+    12.678722309335296,
+    10.613624956443463,
+    16.953333333333333
+   ],
+   "n_axes": 1,
+   "titles": [
+    "ADMM-masked backbone \u2192 30 kb 3D map"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    11.227315700122192,
+    12.678722309335296,
+    15.204912835231342,
+    16.953333333333333
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Net raw backbone \u2192 30 kb 3D map"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    1.5209722222222222,
+    9.767912738512369,
+    3.9822413793103446,
+    12.283238089707105
+   ],
+   "n_axes": 1,
+   "titles": [
+    "ADMM 30 kb map (n=88)"
+   ],
+   "axes": [
+    3
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    4.104329501915709,
+    9.767912738512369,
+    6.253793103448276,
+    12.283238089707105
+   ],
+   "n_axes": 1,
+   "titles": [
+    "ADMM 3D (n=82)"
+   ],
+   "axes": [
+    4
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    6.375881226053641,
+    9.767912738512369,
+    8.525344827586206,
+    12.283238089707105
+   ],
+   "n_axes": 1,
+   "titles": [
+    "ADMM-masked 3D (n=86)"
+   ],
+   "axes": [
+    5
+   ]
+  },
+  {
+   "file": "panel_06",
+   "box": [
+    8.647432950191574,
+    9.767912738512369,
+    10.796896551724139,
+    12.287144339707105
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Net raw 3D (n=72)"
+   ],
+   "axes": [
+    6
+   ]
+  },
+  {
+   "file": "panel_07",
+   "box": [
+    10.918984674329504,
+    9.767912738512369,
+    13.06844827586207,
+    12.313238089707106
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Net X$_{10}$ 3D (n=84)"
+   ],
+   "axes": [
+    7
+   ]
+  },
+  {
+   "file": "panel_08",
+   "box": [
+    13.190536398467435,
+    9.767912738512369,
+    15.34,
+    12.283238089707105
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Published 3D (n=90)"
+   ],
+   "axes": [
+    8
+   ]
+  },
+  {
+   "file": "panel_09",
+   "box": [
+    1.5984722222222223,
+    5.183395367722027,
+    15.34,
+    9.409428518884178
+   ],
+   "n_axes": 1,
+   "titles": [
+    "FLAMINGO metrics on the 30 kb structures (19 cells): \u03c1(3D distance, IF$^{-0.5}$ of the cell's ADMM 30 kb map), structure agreement, published cell specificity"
+   ],
+   "axes": [
+    9
+   ]
+  },
+  {
+   "file": "panel_10",
+   "box": [
+    2.085,
+    2.050000000000002,
+    15.34,
+    4.8722618425382835
+   ],
+   "n_axes": 1,
+   "titles": [
+    "D   CTCF motif at 30 kb TAD boundaries (HOMER v5.1, repeats masked, GC-normalised; background = valid bins > 2 bins from a boundary)"
+   ],
+   "axes": [
+    10
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "A: blue circles: TAD boundaries of the ADMM 30 kb map;  black triangles: boundaries of the 3D map;  grey lines: 300 kb reconstruction domains",
+   "box": [
+    4.513125,
+    17.108,
+    12.486875,
+    17.231906249999998
+   ],
+   "size": 9.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "center",
+   "rotation": 0.0
+  },
+  {
+   "text": "30 kb Tensor-FLAMINGO with network-predicted backbones (ADMM 30 kb domains shared): K562 chr21",
+   "box": [
+    3.64625,
+    17.48,
+    13.35375,
+    17.67
+   ],
+   "size": 15.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "center",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [
+  {
+   "axes": null,
+   "text": "A",
+   "box": [
+    1.7,
+    16.775,
+    1.86125,
+    16.975
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  },
+  {
+   "axes": null,
+   "text": "B",
+   "box": [
+    1.7,
+    12.595,
+    1.86125,
+    12.795
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  },
+  {
+   "axes": null,
+   "text": "C",
+   "box": [
+    1.7,
+    9.46,
+    1.86125,
+    9.66
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  }
+ ],
+ "overlay": null,
+ "tight_box": [
+  1.5609722222222224,
+  2.090000000000002,
+  15.3,
+  17.67
+ ]
+}

@@ -1,4 +1,4 @@
-# K562: full-dataset network, 3D structures and orthogonal validation (v009–v042)
+# K562: full-dataset network, 3D structures and orthogonal validation (v009–v045)
 
 This continues the [main README](../README.md), which covers the network up to v019 (the chr18–21 model). It adds:
 - the network trained on the whole genome on a Slurm cluster;
@@ -26,6 +26,9 @@ The conventions are those of the main README:
 | v042 | `v042_tflamingo_chr21.R`, `v042_storm_chr21.py`, `v042_fig_storm.py` | chr21 structures from ADMM-150 and three networks, scored against STORM imaging (Bintu et al. 2018) and bulk Hi-C with the Tensor-FLAMINGO paper's protocol | `output/v042_fig_storm_chr21.png`, `output/v042_storm_chr21_*` |
 | v042 | `v042_storm_targets.py`, `v042_storm_finetune.py`, `v042_storm_finetune_all.py` | supervised fine-tuning of the network against the matched STORM cells (last layer, or all layers), 3-fold cross-validation over the matched cells | `records/v042_storm_chr21/storm_targets.npz` |
 | v042 | `v042_mesc_benchmarks.py` | mouse ESC benchmark maps (bulk Hi-C 4DN, the 3D ATAC-PALM series Hi-C GSE126112, GAM GSE64881) for chr19. **Started, not finished** | — |
+| v043 | `v043_panel_export.py`, `v043_build_pptx.py`, `v043_extra_slides.py`, `v043_fig8_population_variants.py`, `v043_fig13_step_rollout.py` | the review as an editable PowerPoint: every panel a separate SVG, captions in the notes; chr22 TAD list; Part G slides | `output/v043_k562_figures_editable/` |
+| v044 | `v044_train_size_comparison.py` | 3- vs 4- vs 20-chromosome training: test/val curves vs ADMM stopped early, per-cell paired test at K*, generalisation gap | `output/v044_train_size_comparison.{png,tsv}` |
+| v045 | `v045_fig33_highres_jpeg.py` | Figure 33 as a high-resolution JPEG for slides | `output/v045_fig33_storm_chr21_highres.jpg` |
 | v005 | `v005_benchmark_papers.py` | the first STORM / bulk Hi-C / curvature / loop benchmark of the chr21 structure sets | — |
 
 `output/models/v012_val21_pkg.pt` is the chromosome-CV fold that holds chr21 out (train chr18–20, K = 9). It is the

@@ -1,0 +1,481 @@
+{
+ "stem": "v035_fig3_ep_contacts",
+ "fig_size": [
+  18.0,
+  15.0
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    2.21,
+    11.544284346378006,
+    4.200719596762832,
+    13.196059225863175
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 ADMM-150\nz = +0.29"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    4.3375589750011745,
+    11.646704631268904,
+    6.328278571764006,
+    13.09363894097228
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 network\nz = +0.27"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    6.465117950002349,
+    11.47496783894469,
+    8.45583754676518,
+    13.265375733296493
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 12 ADMM-150\nz = +0.37"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    8.592676925003524,
+    11.460989546763404,
+    10.583396521766353,
+    13.27935402547778
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 12 network\nz = +0.22"
+   ],
+   "axes": [
+    3
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    10.7148338520768,
+    10.756232461130073,
+    16.316305814927286,
+    13.555239583333332
+   ],
+   "n_axes": 1,
+   "titles": [
+    "87 testable chr22 benchmark pairs x 19 cells: r = 0.747\nLIMK2: contact in 0/19 cells; MPST: contact in 0/19 cells; SYNGR1: contact in 0/19 cells"
+   ],
+   "axes": [
+    16
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    2.249327112058852,
+    7.996006825938564,
+    4.161392484703979,
+    10.358329920364051
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 ADMM-150\nz = +1.05"
+   ],
+   "axes": [
+    4
+   ]
+  },
+  {
+   "file": "panel_06",
+   "box": [
+    4.500179089857924,
+    7.996006825938564,
+    6.165658456907258,
+    10.358329920364051
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 network\nz = +1.20"
+   ],
+   "axes": [
+    5
+   ]
+  },
+  {
+   "file": "panel_07",
+   "box": [
+    6.72052369220104,
+    7.996006825938564,
+    8.20043180456649,
+    10.358329920364051
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 12 ADMM-150\nz = +1.51"
+   ],
+   "axes": [
+    6
+   ]
+  },
+  {
+   "file": "panel_08",
+   "box": [
+    8.817030639396217,
+    7.996006825938564,
+    10.359042807373662,
+    10.358329920364051
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 12 network\nz = +1.07"
+   ],
+   "axes": [
+    7
+   ]
+  },
+  {
+   "file": "panel_09",
+   "box": [
+    10.7148338520768,
+    7.596784603716343,
+    16.24,
+    10.40232992036405
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Validated pairs vs distance-matched non-validated pairs\n(population imputed maps; percentile among the matched pairs)"
+   ],
+   "axes": [
+    17
+   ]
+  },
+  {
+   "file": "panel_10",
+   "box": [
+    2.658484798381416,
+    4.803003412969282,
+    3.752234798381416,
+    7.170014007394766
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 ADMM-150\nz = -5.42 (contact)"
+   ],
+   "axes": [
+    8
+   ]
+  },
+  {
+   "file": "panel_11",
+   "box": [
+    4.896043773382591,
+    4.803003412969282,
+    5.769793773382591,
+    7.165326507394766
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 network\nz = +0.01"
+   ],
+   "axes": [
+    9
+   ]
+  },
+  {
+   "file": "panel_12",
+   "box": [
+    6.653280709495143,
+    4.803003412969282,
+    8.267674787272385,
+    7.165326507394766
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 12 ADMM-150\nz = +0.31"
+   ],
+   "axes": [
+    10
+   ]
+  },
+  {
+   "file": "panel_13",
+   "box": [
+    8.656897735657104,
+    4.803003412969282,
+    10.519175711112773,
+    7.165326507394766
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 12 network\nz = +0.70"
+   ],
+   "axes": [
+    11
+   ]
+  },
+  {
+   "file": "panel_14",
+   "box": [
+    10.6023338520768,
+    4.44309369074706,
+    16.24,
+    7.209326507394767
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Enrichment of active-promoter x strong-enhancer pairs among 3D contacts\n(dots: 19 cells; bar: pooled, observed/expected)"
+   ],
+   "axes": [
+    18
+   ]
+  },
+  {
+   "file": "panel_15",
+   "box": [
+    2.6098112137598535,
+    1.6099999999999965,
+    3.8009083830029784,
+    3.972323094425481
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 ADMM-150\nz = -0.09"
+   ],
+   "axes": [
+    12
+   ]
+  },
+  {
+   "file": "panel_16",
+   "box": [
+    4.618816949766457,
+    1.6099999999999965,
+    6.047020596998721,
+    3.977010594425481
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1 network\nz = -2.63 (contact)"
+   ],
+   "axes": [
+    13
+   ]
+  },
+  {
+   "file": "panel_17",
+   "box": [
+    6.7120296214048585,
+    1.6099999999999965,
+    8.208925875362668,
+    3.972323094425481
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 12 ADMM-150\nz = -0.44"
+   ],
+   "axes": [
+    14
+   ]
+  },
+  {
+   "file": "panel_18",
+   "box": [
+    8.592676925003524,
+    1.8130508827766771,
+    10.583396521766353,
+    3.769272211648801
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 12 network\nz = -0.26"
+   ],
+   "axes": [
+    15
+   ]
+  },
+  {
+   "file": "panel_19",
+   "box": [
+    11.166361629854578,
+    0.49040955631399136,
+    18.656361629854576,
+    3.7004095563139914
+   ],
+   "n_axes": 1,
+   "titles": [],
+   "axes": [
+    19
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "SYNGR1 <- enhancer in MGAT3 (103 kb)  [CRISPRi-validated (Gasperini 2019)]",
+   "box": [
+    2.25,
+    13.59,
+    7.90125,
+    13.73
+   ],
+   "size": 11.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#7a0000",
+   "ha": "left",
+   "rotation": 0.0
+  },
+  {
+   "text": "LIMK2 <- enhancer (1.03 Mb)  [CRISPRi-validated (Gasperini 2019)]",
+   "box": [
+    2.25,
+    10.396996587030717,
+    7.07,
+    10.536996587030718
+   ],
+   "size": 11.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#7a0000",
+   "ha": "left",
+   "rotation": 0.0
+  },
+  {
+   "text": "KLHL22... promoter - strong enhancer (480 kb)  [contact in 6/19 cells, p = 0.002]",
+   "box": [
+    2.25,
+    7.203993174061434,
+    7.99375,
+    7.343993174061434
+   ],
+   "size": 11.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#003b7a",
+   "ha": "left",
+   "rotation": 0.0
+  },
+  {
+   "text": "PLXNB2 promoter - strong enhancer (240 kb)  [contact in 6/19 cells, p = 0.005]",
+   "box": [
+    2.25,
+    4.010989761092148,
+    7.8875,
+    4.150989761092148
+   ],
+   "size": 11.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#003b7a",
+   "ha": "left",
+   "rotation": 0.0
+  },
+  {
+   "text": "Enhancer-promoter contacts in network vs ADMM-150 structures, K562 chr22 (test chromosome)\na: local zooms (+-240 kb), enhancer bead red, promoter bead blue; z = closeness among all pairs at that distance (<= -1.645 = contact)",
+   "box": [
+    3.6125,
+    13.937000000000001,
+    14.3875,
+    14.325
+   ],
+   "size": 13.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "center",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [
+  {
+   "axes": null,
+   "text": "a",
+   "box": [
+    1.2600000000000002,
+    13.535,
+    1.3825,
+    13.735
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  },
+  {
+   "axes": null,
+   "text": "b",
+   "box": [
+    10.8,
+    13.535,
+    10.93625,
+    13.735
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  },
+  {
+   "axes": null,
+   "text": "c",
+   "box": [
+    10.8,
+    10.31,
+    10.92375,
+    10.51
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  },
+  {
+   "axes": null,
+   "text": "d",
+   "box": [
+    10.8,
+    7.16,
+    10.935,
+    7.36
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  }
+ ],
+ "overlay": null,
+ "tight_box": [
+  1.2600000000000002,
+  0.5304095563139913,
+  18.616361629854577,
+  14.325000000000001
+ ]
+}

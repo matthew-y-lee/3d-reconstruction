@@ -1,0 +1,46 @@
+# mean +- sd over cells; wilcoxon_p = paired signed-rank test vs admm_masked over the same cells
+structure	n_cells	metric	mean	sd	wilcoxon_p_vs_admm_masked
+admm_full	19	rho_all_admm	0.7356	0.0244	0.0446
+admm_full	19	rho_intra_admm	0.4134	0.0571	0.225
+admm_full	19	rho_all_pooled	0.7321	0.0512	0.515
+admm_full	19	rho_intra_pooled	0.2631	0.0577	0.0289
+admm_full	19	rho_struct_vs_admm_masked	0.7628	0.0665	
+admm_full	19	rel_dist_err_vs_admm_masked	0.0703	0.0179	
+admm_full	19	rmsd_vs_admm_masked	0.7258	0.1450	
+admm_full	19	rho_published_same_cell	0.7207	0.0554	0.595
+admm_full	19	rho_published_other_cells_mean	0.7223	0.0460	0.196
+admm_full	19	published_cell_specificity	-0.0016	0.0597	0.515
+admm_full		curvature_boundary_vs_flank	3.1957 vs 3.9274		Mann-Whitney p=0.961 (n=209,1121)
+admm_masked	19	rho_all_admm	0.7190	0.0330	
+admm_masked	19	rho_intra_admm	0.3954	0.0450	
+admm_masked	19	rho_all_pooled	0.7409	0.0433	
+admm_masked	19	rho_intra_pooled	0.2264	0.0486	
+admm_masked	19	rho_struct_vs_admm_masked	1.0000	0.0000	
+admm_masked	19	rel_dist_err_vs_admm_masked	0.0000	0.0000	
+admm_masked	19	rmsd_vs_admm_masked	0.0000	0.0000	
+admm_masked	19	rho_published_same_cell	0.7120	0.0582	
+admm_masked	19	rho_published_other_cells_mean	0.7081	0.0438	
+admm_masked	19	published_cell_specificity	0.0039	0.0550	
+admm_masked		curvature_boundary_vs_flank	3.6781 vs 4.0387		Mann-Whitney p=0.871 (n=209,1121)
+nn_raw_dna_pop	19	rho_all_admm	0.6950	0.0239	0.00714
+nn_raw_dna_pop	19	rho_intra_admm	0.3616	0.0615	0.0546
+nn_raw_dna_pop	19	rho_all_pooled	0.8554	0.0187	3.81e-06
+nn_raw_dna_pop	19	rho_intra_pooled	0.1920	0.0589	0.0401
+nn_raw_dna_pop	19	rho_struct_vs_admm_masked	0.6392	0.0530	
+nn_raw_dna_pop	19	rel_dist_err_vs_admm_masked	0.1180	0.0148	
+nn_raw_dna_pop	19	rmsd_vs_admm_masked	0.8012	0.0889	
+nn_raw_dna_pop	19	rho_published_same_cell	0.8236	0.0480	3.81e-06
+nn_raw_dna_pop	19	rho_published_other_cells_mean	0.8154	0.0329	7.63e-06
+nn_raw_dna_pop	19	published_cell_specificity	0.0082	0.0314	0.768
+nn_raw_dna_pop		curvature_boundary_vs_flank	4.9783 vs 6.8599		Mann-Whitney p=1 (n=228,1064)
+nn_x10_conv5_pop	19	rho_all_admm	0.7008	0.0347	0.0204
+nn_x10_conv5_pop	19	rho_intra_admm	0.4182	0.0591	0.145
+nn_x10_conv5_pop	19	rho_all_pooled	0.7321	0.0535	0.623
+nn_x10_conv5_pop	19	rho_intra_pooled	0.2637	0.0544	0.0874
+nn_x10_conv5_pop	19	rho_struct_vs_admm_masked	0.6780	0.0823	
+nn_x10_conv5_pop	19	rel_dist_err_vs_admm_masked	0.0897	0.0226	
+nn_x10_conv5_pop	19	rmsd_vs_admm_masked	0.7816	0.1519	
+nn_x10_conv5_pop	19	rho_published_same_cell	0.7194	0.0454	0.568
+nn_x10_conv5_pop	19	rho_published_other_cells_mean	0.7076	0.0470	0.86
+nn_x10_conv5_pop	19	published_cell_specificity	0.0118	0.0372	0.679
+nn_x10_conv5_pop		curvature_boundary_vs_flank	2.9719 vs 3.9279		Mann-Whitney p=0.98 (n=228,1083)

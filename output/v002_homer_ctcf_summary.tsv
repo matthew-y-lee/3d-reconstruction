@@ -1,0 +1,5 @@
+source	boundary_bins	background_bins	target_windows	background_windows	CTCF_rank	CTCF_n_known	CTCF_p	CTCF_pct_target	CTCF_pct_bg	BORIS_rank	BORIS_n_known	BORIS_p	BORIS_pct_target	BORIS_pct_bg	top5_known	ctcf_per100kb_boundary	ctcf_per100kb_background	ctcf_mannwhitney_p_greater	spearman_insulation_vs_ctcf_density
+admm	11	73	3300	21798	418	1049	1e0	2.67%	2.57%	635	1049	1e0	3.61%	3.70%	Atf1(bZIP);LXRE(NR),DR4;VRN1(ABI3VP1);ZBTB12(Zf);THRb(NR)	2.33	2.00	0.117	-0.510 (p=2.3e-08)
+nn_raw_dna_pop	12	70	3600	20996	350	1049	1e0	2.50%	2.35%	760	1049	1e0	3.22%	3.41%	LBD23(LOBAS2);Oct11(POU,Homeobox);ZNF675(Zf);WRKY47(WRKY);AT1G01250(AP2EREBP)	2.50	2.33	0.178	-0.542 (p=1.9e-09)
+nn_x10_conv5_pop	12	70	3549	21000	341	1049	1e0	2.59%	2.42%	849	1049	1e0	3.16%	3.41%	RORgt(NR);RORgt(NR);SpiB(ETS);VRN1(ABI3VP1);DMRT6(DM)	2.50	2.17	0.137	-0.459 (p=7.7e-07)
+pooled_raw	12	70	3600	20945	296	1049	1e0	2.44%	2.27%	834	1049	1e0	3.06%	3.32%	RORa(NR);WRKY42(WRKY);WRKY47(WRKY);AT3G42860(zfGRF);LBD23(LOBAS2)	2.50	2.33	0.16	-0.525 (p=7.9e-09)

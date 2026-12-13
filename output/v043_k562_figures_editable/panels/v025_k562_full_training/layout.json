@@ -1,0 +1,145 @@
+{
+ "stem": "v025_k562_full_training",
+ "fig_size": [
+  15.0,
+  8.2
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    0.10999999999999979,
+    3.814465277777778,
+    5.051828703703705,
+    7.396041666666667
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Training loss per layer"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    5.184328703703703,
+    3.814465277777778,
+    9.970914351851851,
+    7.2849305555555555
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Spearman, near pairs (|i\u2212j| < 128)"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    10.104247685185184,
+    3.814465277777778,
+    14.889999999999999,
+    7.2849305555555555
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Spearman, all pairs"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    0.20357638888888877,
+    0.274,
+    5.051828703703705,
+    3.7444652777777767
+   ],
+   "n_axes": 1,
+   "titles": [
+    "AUROC, near pairs"
+   ],
+   "axes": [
+    3
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    5.122662037037037,
+    0.274,
+    9.970914351851851,
+    3.7444652777777767
+   ],
+   "n_axes": 1,
+   "titles": [
+    "AUROC, all pairs"
+   ],
+   "axes": [
+    4
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    10.040914351851852,
+    0.274,
+    14.889999999999999,
+    3.7444652777777767
+   ],
+   "n_axes": 1,
+   "titles": [
+    "agreement on X \u2265 1"
+   ],
+   "axes": [
+    5
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "K562 30 kb global network, full dataset: train chr1\u201319 + chr21, val chr20, test chr22  \u00b7  10 layers trained  \u00b7  K* = 10 (best val near Spearman)",
+   "box": [
+    0.15,
+    7.902041666666667,
+    9.610833333333334,
+    8.036000000000001
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#191919",
+   "ha": "left",
+   "rotation": 0.0
+  },
+  {
+   "text": "All scores against each chromosome's final 150-iteration ADMM tensor, mean over 19 cells; unobserved pairs only. Grey vertical line = K*. Validation loss is only available where the validation chromosome has the matching ADMM iterate (chr20 has the final one only).",
+   "box": [
+    0.15,
+    0.021,
+    12.485,
+    0.12152083333333333
+   ],
+   "size": 7.5,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#666666",
+   "ha": "left",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [],
+ "overlay": null,
+ "tight_box": [
+  0.1499999999999998,
+  0.021000000000000005,
+  14.850000000000001,
+  8.036000000000001
+ ]
+}

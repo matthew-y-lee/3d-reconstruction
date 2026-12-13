@@ -18,6 +18,10 @@ Outputs in <out_dir>/<chrom>_30kb/ (LRTCRun-compatible: src/lrtc_dataset_utils.p
   high_resolution_instrumented/final_dual.npz                  Y_obs, mu_next, n_iter, converged
   checkpoint.pt (every --ckpt_every iterations, resumable; deleted when done)
 Usage: python v006_admm_lean.py --chrom chr22 --out_dir DIR [--threads 6] [--crop lo:hi] [--check_iters 3] [--device cuda]
+v023: --r6_tensor NAME --r6_dir DIR --r6_assign TSV [--res 300000] runs the same ADMM on a mouse R6 tensor (cell-type
+metapixels, class pseudobulk or random mixed-type control of scripts/v023_metapixels.py), built from the per-pixel
+counts of scripts/v023_class_tensors.py with the same tflamingo_prep linear transform as K562, slices in the
+metapixel order (no RawCount file-name reordering). Output <out_dir>/<NAME>/<chrom>_<res>kb[_crop..]/.
 Paths: the data root defaults to the external drive; set TFL_EXT=<dir holding cell_manifest.tsv and gen_test/raw> to
 run elsewhere (e.g. the cluster). src/ is found next to this script's folder.
 """
@@ -35,6 +39,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, f'{ROOT}/src')
 import generate_training_data as g  # noqa: E402
 import tflamingo_prep as tp  # noqa: E402
+sys.path.insert(0, f'{ROOT}/scripts')
 
 EXT = os.environ.get('TFL_EXT', 'data')
 PAPER_CELLS = [l.split('\t')[2] for l in open(f'{EXT}/cell_manifest.tsv')][1:]   # Cell_1..Cell_19
@@ -51,6 +56,34 @@ def build_input(chrom, res=30000):
     order = tp.lrtc_order(len(idx))
     M = np.stack([tp.to_dense(trans[o], N) for o in order])
     return M, [f'RawCount_Cell_{o + 1}.txt' for o in order]
+
+
+def build_input_r6(tensor, chrom, res, r6_dir, assign_path, lo=0, hi=None, depth_to_metapixel=False):
+    """v023: R6 tensor input (slice order = metapixel order), same binning/transform path as build_input.
+    The transform uses the whole chromosome (totals, missing rate, diagonal); only [lo:hi] is made dense.
+    v037 depth_to_metapixel: before the transform, scale every slice's counts so its total equals the mean total of a
+    cell-type metapixel slice on this chromosome (= all QC-pixel contacts / number of cell-type slices). For the class
+    pseudobulk, whose slices pool whole classes: the K562 regression in linear_transform (exp of ... + B4 d1[i] d1[j])
+    explodes at pooled depth (300 kb inputs up to 1e50); scaled to metapixel depth it stays in the range of the
+    cell-type tensors. Counts become fractional; the nonzero pattern (missing rate) is unchanged."""
+    import pandas as pd
+    from v023_class_tensors import load_slices
+    A = pd.read_csv(assign_path, sep='\t')
+    slices = load_slices(r6_dir, A, tensor, chrom, res)
+    N = slices[0].N
+    if depth_to_metapixel:
+        ct = A[A.kind == 'celltype']
+        n_ref = len(ct.drop_duplicates(['tensor', 'slice']))
+        pool = sum(sum(x.total() for x in load_slices(r6_dir, A, t, chrom, res)) for t in ct.tensor.unique())
+        ref = pool / n_ref
+        for x in slices:
+            if x.total() > 0:
+                x.v = x.v * (ref / x.total())
+        print(f'{chrom}: slices scaled to the mean cell-type metapixel total {ref:.0f} (pool {pool:.0f} / {n_ref} slices)',
+              flush=True)
+    trans = tp.linear_transform(slices, res)
+    M = np.stack([tp.to_dense(t, N, lo, hi) for t in trans])
+    return M, [f'{tensor}_slice{k}' for k in range(len(slices))]
 
 
 def faithful_plan(I):
@@ -149,23 +182,39 @@ def main():
     p.add_argument('--crop', default='', help='lo:hi bins (testing only)')
     p.add_argument('--save_dual', action='store_true', help='save dual/dual_iter{t:04d}.npz (Y_obs, mu_next) every iteration')
     p.add_argument('--snap_iters', default='', help='comma list of iterations at which to also save X (upper triangle)')
+    p.add_argument('--dual_iters', default='', help='v033: comma list of iterations at which to save dual/dual_iter{t:04d}.npz '
+                   '(as --save_dual, but only these iterations)')
+    p.add_argument('--r6_tensor', default='', help='v023: R6 tensor name from assignments.tsv')
+    p.add_argument('--r6_dir', default='', help='v023: v023_class_tensors.py output dir')
+    p.add_argument('--r6_assign', default='', help='v023: v023_metapixels.py assignments.tsv')
+    p.add_argument('--res', type=int, default=30000, help='v023 R6 input only (K562 input is 30 kb)')
+    p.add_argument('--r6_depth_to_metapixel', action='store_true',
+                   help='v037: scale slices to the mean cell-type metapixel depth before the transform (class pseudobulk)')
     p.add_argument('--check_iters', type=int, default=0,
                    help='chr21 only: run this many iterations, compare with the pipeline snapshots, stop')
     a = p.parse_args()
     torch.set_num_threads(a.threads)
     dt = torch.float32 if a.dtype == 'float32' else torch.float64
-    out = os.path.join(a.out_dir, f'{a.chrom}_30kb' + (f'_crop{a.crop.replace(":", "-")}' if a.crop else ''))
+    crop = f'_crop{a.crop.replace(":", "-")}' if a.crop else ''
+    out = (os.path.join(a.out_dir, a.r6_tensor, f'{a.chrom}_{a.res // 1000}kb{crop}') if a.r6_tensor
+           else os.path.join(a.out_dir, f'{a.chrom}_30kb{crop}'))
     inst = os.path.join(out, 'high_resolution_instrumented')
     os.makedirs(f'{inst}/snapshots', exist_ok=True)
     if os.path.exists(f'{inst}/final_dual.npz') and not a.check_iters:
         print('done already:', out); return
     t0 = time.time()
-    M, files = build_input(a.chrom)
-    if a.crop:
+    if a.r6_tensor:
+        lo, hi = map(int, a.crop.split(':')) if a.crop else (0, None)
+        M, files = build_input_r6(a.r6_tensor, a.chrom, a.res, a.r6_dir, a.r6_assign, lo, hi, a.r6_depth_to_metapixel)
+    else:
+        M, files = build_input(a.chrom)
+    if a.crop and not a.r6_tensor:
         lo, hi = map(int, a.crop.split(':')); M = M[:, lo:hi, lo:hi].copy()
     I, N = M.shape[0], M.shape[1]
     S = Lean(M, dt, a.device)
     print(f'{a.chrom}: I={I} N={N} |omega|={len(S.Mo)} input {time.time() - t0:.0f}s, own slices {S.own}', flush=True)
+    if len(S.Mo) == 0:
+        raise SystemExit(f'{a.chrom}: empty input tensor (no observed entries), stopping')
     nz = np.argwhere(M != 0)
     np.savez_compressed(f'{inst}/input_sparse.npz', idx=nz.astype(np.int32), val=M[M != 0],
                         shape=np.array(M.shape), files=np.array(files))
@@ -186,6 +235,7 @@ def main():
         X, Yo, mu, start, rows = S.init_X(), torch.zeros(len(S.Mo), dtype=torch.float64, device=S.dev), a.mu, 0, []
     n_iter = a.check_iters or a.max_iter
     snaps = {int(x) for x in a.snap_iters.split(',') if x.strip()}
+    dual_its = {int(x) for x in a.dual_iters.split(',') if x.strip()}
     converged, it = False, start - 1
     tstart = time.time()
     for it in range(start, n_iter):
@@ -207,7 +257,7 @@ def main():
             u = upper(X.cpu().numpy())
             print(f'  vs pipeline X_iter{it:04d}: max rel. diff {np.abs(u - ref).max() / np.abs(ref).max():.2e}',
                   flush=True)
-        if a.save_dual:
+        if a.save_dual or it in dual_its:
             os.makedirs(f'{inst}/dual', exist_ok=True)
             np.savez(f'{inst}/dual/dual_iter{it:04d}.npz', Y_obs=Yo.cpu().numpy(), mu_next=mu, iter=it)
         if it in snaps:

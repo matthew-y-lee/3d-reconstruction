@@ -1,0 +1,278 @@
+{
+ "stem": "v002_nn_flamingo_tads_ctcf",
+ "fig_size": [
+  17.0,
+  17.5
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    1.7741913871008552,
+    12.200828508409154,
+    5.042269128691701,
+    15.795333333333332
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Pooled raw input\n12 boundaries"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    5.210301385861783,
+    12.200828508409154,
+    8.298917321897072,
+    15.795333333333332
+   ],
+   "n_axes": 1,
+   "titles": [
+    "ADMM (150 iter.)\n11 boundaries"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    8.466949579067155,
+    12.200828508409154,
+    11.55556551510244,
+    15.795333333333332
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Network, raw input\n12 boundaries"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    11.723597772272525,
+    12.200828508409154,
+    15.786527777777776,
+    15.82933333333333
+   ],
+   "n_axes": 2,
+   "titles": [
+    "Network, from X$_{10}$\n12 boundaries"
+   ],
+   "axes": [
+    3,
+    4
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    1.9055381944444445,
+    9.54575086557019,
+    15.34,
+    11.977584780810588
+   ],
+   "n_axes": 1,
+   "titles": [
+    "TAD boundaries = insulation minima (\u25bc), 1.5 Mb square, strength \u2265 0.1; grey lines: ADMM boundaries"
+   ],
+   "axes": [
+    5
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    1.5967222222222222,
+    8.345760270195756,
+    15.34,
+    9.561834538238848
+   ],
+   "n_axes": 1,
+   "titles": [],
+   "axes": [
+    6
+   ]
+  },
+  {
+   "file": "panel_06",
+   "box": [
+    2.085,
+    5.449932993172414,
+    4.436426404060466,
+    7.974692730566215
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1: ADMM tensor"
+   ],
+   "axes": [
+    7
+   ]
+  },
+  {
+   "file": "panel_07",
+   "box": [
+    4.401854932141674,
+    5.449932993172414,
+    6.753281336202141,
+    7.978598980566215
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1: Network, raw input"
+   ],
+   "axes": [
+    8
+   ]
+  },
+  {
+   "file": "panel_08",
+   "box": [
+    6.71870986428335,
+    5.449932993172414,
+    9.070136268343814,
+    8.004692730566212
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Cell 1: Network, from X$_{10}$"
+   ],
+   "axes": [
+    9
+   ]
+  },
+  {
+   "file": "panel_09",
+   "box": [
+    9.16811320754717,
+    4.832418208919217,
+    15.34,
+    8.182516542597186
+   ],
+   "n_axes": 1,
+   "titles": [
+    "FLAMINGO metrics on the 3D backbones (19 cells)"
+   ],
+   "axes": [
+    10
+   ]
+  },
+  {
+   "file": "panel_10",
+   "box": [
+    2.085,
+    1.8849999999999998,
+    15.340000000000002,
+    4.6660876757650955
+   ],
+   "n_axes": 1,
+   "titles": [
+    "E   CTCF motif at TAD boundaries (HOMER v5.1, chr21 hg19; background = non-boundary valid bins, GC-normalised)"
+   ],
+   "axes": [
+    11
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Tensor-FLAMINGO with network-predicted tensors: K562 chr21, 300 kb backbone",
+   "box": [
+    4.71125,
+    15.8225,
+    12.28875,
+    16.0125
+   ],
+   "size": 15.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "center",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [
+  {
+   "axes": null,
+   "text": "A",
+   "box": [
+    1.7,
+    15.6225,
+    1.86125,
+    15.8225
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  },
+  {
+   "axes": null,
+   "text": "B",
+   "box": [
+    1.7,
+    11.7725,
+    1.86125,
+    11.9725
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  },
+  {
+   "axes": null,
+   "text": "C",
+   "box": [
+    1.7,
+    8.01,
+    1.86125,
+    8.21
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  },
+  {
+   "axes": null,
+   "text": "D",
+   "box": [
+    9.520000000000001,
+    8.01,
+    9.68125,
+    8.21
+   ],
+   "size": 16.0,
+   "weight": "bold",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": null
+  }
+ ],
+ "overlay": null,
+ "tight_box": [
+  1.6367222222222222,
+  1.9249999999999998,
+  15.746527777777777,
+  16.0125
+ ]
+}

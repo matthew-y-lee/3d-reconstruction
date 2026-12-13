@@ -1,0 +1,82 @@
+{
+ "stem": "v010_v008_train_val_curves",
+ "fig_size": [
+  15.0,
+  4.6
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    0.10999999999999988,
+    0.18740624999999986,
+    4.9581418019261,
+    4.199999999999999
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Spearman, unobserved near pairs (|i\u2212j|<128)"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    5.081826813249572,
+    0.18740624999999986,
+    9.929968615175671,
+    4.199999999999999
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Spearman, all unobserved pairs"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    10.053653626499145,
+    0.10999999999999985,
+    14.889999999999999,
+    4.199999999999999
+   ],
+   "n_axes": 1,
+   "titles": [
+    "training loss per layer (smooth L1 to ADMM iterate t_k)"
+   ],
+   "axes": [
+    2
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "v008 global network: train chr18+chr19+chr21, val chr20, test chr22 (30 kb K562)",
+   "box": [
+    0.15,
+    4.367999999999999,
+    5.63125,
+    4.507999999999999
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#191919",
+   "ha": "left",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [],
+ "overlay": null,
+ "tight_box": [
+  0.14999999999999988,
+  0.14999999999999986,
+  14.85,
+  4.508
+ ]
+}

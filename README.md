@@ -8,6 +8,13 @@ on ADMM's own iterates for chr18–21 and tested on a held-out chromosome (chr22
 This repository holds the code, run records, results and figures needed to reproduce the analyses. The raw data and
 the large tensors are not included; see [Data](#data).
 
+**Reviewers: start with [REPRODUCE.md](REPRODUCE.md).** It maps every figure to its script, command and inputs.
+`./reproduce_figures.sh` redraws every figure that needs only this repository.
+
+Later work is documented in:
+- [docs/K562_VALIDATION.md](docs/K562_VALIDATION.md): the full-genome network, chr22 3D structures, and the STORM and bulk Hi-C validation (v009–v045).
+- [docs/MOUSE_R6.md](docs/MOUSE_R6.md): mouse brain Spatial-ATAC-Hi-C (v014–v041).
+
 ## Results
 
 Test chromosome chr22, 30 kb, unobserved pairs, compared against the final 150-iteration ADMM tensor:
@@ -70,7 +77,10 @@ higher (0.60). All K562 figures, with captions, are in `output/v032_k562_figure_
 | `scripts/` | the analyses, numbered in the order they were made (`vNNN_*`); see below |
 | `pipeline/` | runners for the instrumented Tensor-FLAMINGO ADMM runs on chr21 (300 kb and 30 kb, every snapshot and dual saved), the K562 cell manifest, and a small patch to upstream `tflamingo.linear_transformation.R` |
 | `runs/transformer_300kb/` | the commands that trained the attention / DNA / conv transformer variants |
-| `output/` | result tables, figures and saved models; `v012_global_model.pt` is the final network (35 KB) |
+| `output/` | result tables, figures and saved models: `v012_global_model.pt` is the chr18–21 network (35 KB), `models/v009_*_pkg.pt` the 4- and 20-chromosome networks. Also `v032_k562_figure_review.pdf` and the editable deck `v043_k562_figures_editable/` |
+| `pipeline/viz/` | plotting for Figures 2–5: ADMM and FLAMINGO progression, ParaView renders |
+| `colab/` | builder for the Colab notebooks |
+| `docs/` | `K562_VALIDATION.md` (v009–v045), `MOUSE_R6.md` (mouse R6) |
 | `records/` | small run records (training histories, sweep results, ADMM iteration logs, CV models), laid out like the data root, so every figure can be redrawn without retraining |
 
 The main scripts:
@@ -155,4 +165,4 @@ unobserved in the input and compared against the final ADMM tensor, unless state
 ## Mouse brain R6: cell typing and ATAC LSI
 
 Cell typing of Spatial-ATAC-Hi-C mouse brain R6 pixels and the ATAC LSI embedding behind the cell-type metapixels:
-see [mouse_r6_celltyping_lsi/README.md](mouse_r6_celltyping_lsi/README.md).
+see [docs/MOUSE_R6.md](docs/MOUSE_R6.md).
