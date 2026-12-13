@@ -1,0 +1,4 @@
+chrom	pair	source	dod
+chr1	neuron-oligo	pseudobulk	0.03756796609360992
+chr1	neuron-astro	pseudobulk	-0.028703421364297283
+chr1	oligo-astro	pseudobulk	-0.0749607616088642

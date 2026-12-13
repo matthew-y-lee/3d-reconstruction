@@ -164,6 +164,8 @@ later steps run on the cluster and write to `$WORK/out/`.
 | v030, v031 | R6 review PDF and recoloured figures (`output/v030_figure_review.pdf`, `output/v031_*.png`) | `v030_figure_review_pdf.py <dir> out.pdf`, `v031_recolor_celltype_figs.py --v015 … --v016 … --v017 … --v026 … --out D` | C |
 | v033, v034 | K562 network trained / fine-tuned on R6 | `v033_run_experiments.sh` (`v033_mouse_unrolled.py`), `v034_run.sh`, `v034_eval_test.sh`, `v034_admm30_wholechrom.sh` (`v034_r6_finetune.py`) | C |
 | v038, v040 | R6 3D structures and comparison with Takei 2021 seqFISH+ | `v038_flamingo_insomnia.sh` (`v038_flamingo_window_inputs.py`, `v038_flamingo_window.R`), `v040_takei_compare.py reference|compare` | C |
+| v033, v034 results | training histories, per-layer metrics and weights of the R6 networks (`records/cluster/v033_r6_unrolled/`, `records/cluster/v034_r6_finetune/`, K562 starting models in `records/cluster/v033_k562_models/`) | copied from cluster `$WORK/out/` | — |
+| v040 results | Takei comparison tables and figures (`output/v040_takei_compare/`) | `v040_takei_compare.py compare --flamingo out/v038_r6_flamingo --assign out/v027_r6_admm/assignments.tsv --out D` | C |
 | v041 | 30 kb training figures of the R6 networks (`output/v041_training_figures_30kb/`) | `v041_training_figures_30kb.py --work $WORK` | C |
 
 ## 6. Known gaps

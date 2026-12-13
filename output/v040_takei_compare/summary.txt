@@ -1,0 +1,30 @@
+Spearman R6 vs Takei per region (mean over regions; replicates averaged first)
+                         raw       obsexp      
+                        mean count   mean count
+takei_type group                               
+astro      pseudobulk  0.846     1  0.108     1
+neuron     celltype    0.728     1  0.028     1
+           pseudobulk  0.729     2  0.199     2
+           randmix     0.700     1  0.067     1
+           sameclass   0.629     1 -0.126     1
+oligo      pseudobulk  0.656     1  0.033     1
+
+
+Specificity (obsexp; rows R6 class, columns Takei type; mean over regions)
+spec_celltype
+takei_type  astro  neuron  oligo
+r6_class                        
+neuron      0.014   0.028 -0.071
+spec_pseudobulk
+takei_type  astro  neuron  oligo
+r6_class                        
+astro       0.108   0.274  0.147
+neuron      0.069   0.199  0.117
+oligo       0.095   0.118  0.033
+
+Difference of differences (Spearman; mean over regions; > 0 = carries Takei cell-type difference)
+                          mean  count
+pair         group                   
+neuron-astro pseudobulk -0.029      1
+neuron-oligo pseudobulk  0.038      1
+oligo-astro  pseudobulk -0.075      1
