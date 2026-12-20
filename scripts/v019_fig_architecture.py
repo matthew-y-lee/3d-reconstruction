@@ -53,11 +53,11 @@ for i, x in enumerate(xs):
     box(x, y1 + 1.5, 7.5, 7, f'layer {i + 1}', fc='#fff1e8', ec=ORANGE, bold=True)
 ax.text(49.3, y1 + 5, '· · ·', fontsize=14, ha='center', va='center', color=TEXT2)
 box(54, y1 + 1.5, 7.5, 7, f'layer {K}', fc='#fff1e8', ec=ORANGE, bold=True)
-box(65.5, y1, 13, 10, 'clamp to M on Ω\n(as ADMM:\nX = M there)', fc='#f4f4f4')
+box(65.5, y1, 13, 10, 'output X_K\n(no projection:\nentries on Ω are\nnot reset to M)', fc='#f4f4f4')
 box(82.5, y1, 17, 10, 'completed 30 kb tensor\n→ per-cell IF / PD maps\n→ FLAMINGO intra-\ndomain structures', fc='#e0f5ef', ec=GREEN)
 for xa, xb in [(14.5, 17.2), (25.3, 27.2), (35.3, 37.2), (45.3, 47.0), (51.5, 53.7), (61.8, 65.2), (79, 82.2)]:
     arrow(xa, y1 + 5, xb, y1 + 5)
-ax.text(24, y1 - 2.6, 'state passed between layers: estimate X_k (I × N × N) and scaled dual D_k (on Ω only)',
+ax.text(24, y1 - 2.6, 'state passed between layers: estimate X_k (I × N × N) and scaled dual D_k (on Ω only); X_0 = 0, D_0 = 0',
         fontsize=8, color=TEXT2)
 # zoom lines from layer k
 ax.plot([27.5, 3], [y1 + 1.2, 66], color='#dddddd', lw=1, ls='--')
@@ -67,7 +67,7 @@ ax.add_patch(FancyBboxPatch((1.5, 13), 96.5, 52, boxstyle='round,pad=0.4,roundin
 ax.text(3, 63, 'layer k (one global step; exact ADMM structure, learned spectral rule)', fontsize=9.5, color=TEXT, va='top')
 yy = 44
 box(3, yy, 14, 12, 'P_k = M + D_k on Ω\n       X_k elsewhere', fc='#f4f4f4')
-box(21, yy, 13, 12, 'FFT across\nthe 19 cells\n→ 10 slices\n(faithful set)', fc='#f4f4f4')
+box(21, yy, 13, 12, 'FFT across\nthe 19 cells;\nslices 0, 2–10\n(1, 18 set to 0,\nas published)', fc='#f4f4f4')
 box(38, yy, 15, 12, 'Hermitian eigh\nper slice\nH = V diag(w) V^H\n(N × N, global)', fc='#f4f4f4')
 box(57, yy, 19, 12, 'learned shrinkage\nd = sign(w)·relu(|w| − τ_k)\n      · exp(g_k(·))', fc='#fff1e8', ec=ORANGE, lw=1.6)
 box(80, yy, 16.5, 12, 'X_{k+1} =\ninverse FFT of\nV diag(d) V^H', fc='#f4f4f4')

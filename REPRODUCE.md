@@ -147,6 +147,7 @@ The detailed protocol is in [docs/K562_VALIDATION.md](docs/K562_VALIDATION.md). 
 |---|---|---|---|
 | `v044_train_size_comparison.png` (3 / 4 / 20 chromosomes: test and val curves, per-cell paired test, generalisation gap) | `scripts/v044_train_size_comparison.py --inputs $I` | `I/v008_local_3chrom_history.json`, `I/v009_{4chrom,full}_history.json` | A |
 | `v045_fig33_storm_chr21_highres.jpg` (Figure 33 for slides) | `scripts/v045_fig33_highres_jpeg.py` (runs `v042_fig_storm.py` unchanged, JPEG quality 95, about 24.5 MP) | as Figure 33 | A |
+| `v047_results_draft/supplementary_figures.pdf` (Supplementary Figures S1–S35 of the manuscript, in citation order) | `scripts/v047_supplement.py` (builder `scripts/v046_supplement.py`; needs pypdf) | `output/v032_k562_figure_review.pdf`, `output/v019_fig1_architecture.png`, `output/v041_training_figures_30kb/fig_all.png`, `output/v044_train_size_comparison.png` | A |
 
 ## 5. Mouse brain R6 (Spatial-ATAC-Hi-C)
 
