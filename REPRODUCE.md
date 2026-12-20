@@ -147,6 +147,9 @@ The detailed protocol is in [docs/K562_VALIDATION.md](docs/K562_VALIDATION.md). 
 |---|---|---|---|
 | `v044_train_size_comparison.png` (3 / 4 / 20 chromosomes: test and val curves, per-cell paired test, generalisation gap) | `scripts/v044_train_size_comparison.py --inputs $I` | `I/v008_local_3chrom_history.json`, `I/v009_{4chrom,full}_history.json` | A |
 | `v045_fig33_storm_chr21_highres.jpg` (Figure 33 for slides) | `scripts/v045_fig33_highres_jpeg.py` (runs `v042_fig_storm.py` unchanged, JPEG quality 95, about 24.5 MP) | as Figure 33 | A |
+| `v047_results_draft/fig1`–`fig4` (main Figures 1–4 of the manuscript) | `scripts/v047_results_figures.py` (uses `v046_main_figures.py`, `v049_restyle.py`) | `output/v047_results_draft/panels_hires/`, `output/v043_k562_figures_editable/panels/`, `output/v046_neurips_draft/panels_fixed/`, `records/cluster/v034_r6_finetune/eval_test_whole30/` | A |
+| `v048_fig_pipeline_pair.png` (Fig. 1a) | `scripts/v048_fig_pipeline_pair.py` | none | A |
+| `v050_bulk_tads_chr22.tsv` (Fig. 4 TADs vs bulk Hi-C) | `scripts/v050_bulk_tads_chr22.py` | `output/v050_bulk_chr22_30kb.npz`, `output/v050_GSE63525_K562_Arrowhead_domainlist.txt.gz`, `output/v050_v035_insulation_chr22.npz` | A |
 | `v047_results_draft/supplementary_figures.pdf` (Supplementary Figures S1–S35 of the manuscript, in citation order) | `scripts/v047_supplement.py` (builder `scripts/v046_supplement.py`; needs pypdf) | `output/v032_k562_figure_review.pdf`, `output/v019_fig1_architecture.png`, `output/v041_training_figures_30kb/fig_all.png`, `output/v044_train_size_comparison.png` | A |
 
 ## 5. Mouse brain R6 (Spatial-ATAC-Hi-C)

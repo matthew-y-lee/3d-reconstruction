@@ -53,8 +53,9 @@ bulk K562 Hi-C as well as ADMM does. On mouse brain Spatial-ATAC-Hi-C, the K562 
 performs at about the level of ADMM stopped at 10 iterations; after fine-tuning it matches a network trained on mouse
 data alone.
 
-Supplementary figures S1–S35 of the manuscript: `output/v047_results_draft/supplementary_figures.pdf`. Every K562
-figure with its caption: `output/v032_k562_figure_review.pdf`.
+The manuscript draft is `output/v047_results_draft/v047_results_draft.docx` (and `.pdf`), with main Figures 1–4 as
+`fig1`–`fig4` (`.jpg`, `.png`, `.pdf`, 600 dpi) and Supplementary Figures S1–S35 as `supplementary_figures.pdf` in the
+same folder. Every K562 figure with its caption: `output/v032_k562_figure_review.pdf`.
 
 ## 2. System requirements
 
@@ -107,7 +108,8 @@ pip install -r requirements.txt
 | Seurat 5.1.0 with SeuratObject 5.0.2; irlba, mclust (R) | | mouse cell typing (`v014`–`v017`) |
 | SnapATAC2 2.6.4, scanpy 1.11.5, leidenalg, magic-impute 3.0.0, scOpen 1.0.1 (Python) | | mouse ATAC gene matrices and embeddings (`v014`, `v015`, `v026`) |
 | sra-tools, bwa, pairtools | | mouse raw reads → per-pixel Hi-C pairs (`v018`, `v028`) |
-| hic-straw | 1.3.1 | streaming bulk Hi-C `.hic` files (`v042_mesc_benchmarks.py`) |
+| hic-straw | 1.3.1 | streaming bulk Hi-C `.hic` files (`v042_mesc_benchmarks.py`; `v050` only when its bulk cache is missing) |
+| Node.js with the `docx` npm package | | building the Word draft (`v047_build_results.js`) |
 | ParaView (`pvpython`) | 6.2 | 3D renders (review Figures 5, 15, 16, 30–32) |
 | HOMER with hg19 | 5.1 | CTCF motif enrichment at TAD boundaries (`v002`/`v003_homer_ctcf*.py`) |
 
@@ -150,6 +152,13 @@ np.save('/tmp/M.npy', M)
 EOF
 python scripts/v013_global_model.py predict --pkg output/v012_global_model.pt --input /tmp/M.npy --out /tmp/X.npy
 python -c "import numpy as np; X = np.load('/tmp/X.npy'); print(X.shape, np.isfinite(X).all())"
+```
+
+Optionally, rebuild main Figures 1–4 of the manuscript from the per-panel exports in the repository (about 80 s;
+the output matches the committed figures pixel for pixel; fonts: Times New Roman and DejaVu Sans):
+
+```bash
+python scripts/v047_results_figures.py --out /tmp/main_figures
 ```
 
 Expected output: step 1 ends with `done; see git status output/`. Step 2 lists S1–S35 with their sections. Step 3
@@ -211,8 +220,14 @@ A full rerun, in order:
 5. **3D structures and validation.** `scripts/v035_*` (chr22 structures, TADs, enhancer–promoter contacts) and
    `scripts/v042_*` (chr21 STORM and bulk Hi-C).
 6. **Mouse transfer.** `scripts/v014`–`v041` in numeric order; the run order is in [docs/MOUSE_R6.md](docs/MOUSE_R6.md).
-7. **Manuscript figures.** `python scripts/v047_supplement.py` builds the supplement; main-figure panels are exported
-   with `scripts/v043_panel_export.py`.
+7. **Manuscript figures.** Panels are exported per figure with `scripts/v043_panel_export.py` (`V043_DPI=600` for the
+   600 dpi panels in `output/v047_results_draft/panels_hires/`, `V043_RESTYLE=1` for the house style of
+   `scripts/v049_restyle.py`). `python scripts/v047_results_figures.py` assembles main Figures 1–4,
+   `python scripts/v048_fig_pipeline_pair.py` draws the Fig. 1a pipeline panel, `python scripts/v047_supplement.py`
+   builds the supplement, and `python scripts/v050_bulk_tads_chr22.py` runs the bulk Hi-C TAD comparison (Fig. 4,
+   Supplementary Fig. S34). The Word draft is built by `scripts/v047_build_results.js` (Node.js with the `docx`
+   package: `NODE_PATH=<dir with docx> node scripts/v047_build_results.js output/v047_results_draft out.docx`), then
+   `python scripts/v047_docx_nocompress.py out.docx` keeps the figures uncompressed.
 
 **Metrics.** Unless stated otherwise, accuracy is a Spearman correlation of slog(x) = sign(x)·log(1 + |x|), or an
 AUROC for final value ≥ 1, computed on entries unobserved in the input and compared against the final ADMM tensor.
@@ -386,7 +401,13 @@ file starts with a docstring giving its inputs, outputs and usage, and `python <
 | `v039_k562_training_set_comparison.py`, `v044_train_size_comparison.py` | 3, 4 or 20 training chromosomes |
 | `v043_panel_export.py`, `v043_build_pptx.py`, `v043_extra_slides.py`, `v043_fig13_step_rollout.py`, `v043_fig8_population_variants.py` | per-panel export (SVG/PNG) and the editable deck |
 | `v045_fig33_highres_jpeg.py` | Figure 33 as a high-resolution JPEG |
+| `v046_main_figures.py` | first four-figure layout (NeurIPS-style draft); its layout code and mouse panel (Fig. 3) are reused by v047 |
 | `v046_supplement.py`, `v047_supplement.py` | supplementary figures S1–S35 (v047 puts them in the order the manuscript cites them) |
+| `v047_results_figures.py` | **main Figures 1–4 of the manuscript**, 600 dpi JPEG, PNG and PDF |
+| `v047_build_results.js`, `v047_docx_nocompress.py` | builds the Word draft of the Results; stores its figures uncompressed |
+| `v048_fig_pipeline_pair.py` | Fig. 1a: Tensor-FLAMINGO with ADMM next to Tensor-FLAMINGO with the network |
+| `v049_restyle.py` | house style applied to every panel: black text, capitalized titles and axis labels |
+| `v050_bulk_tads_chr22.py` | chr22 TAD boundaries of the imputed maps against bulk K562 Hi-C (Rao 2014 insulation and Arrowhead domains), with a shuffled-boundary null |
 
 **3D structures and validation, K562 (v035, v042)**
 
@@ -428,9 +449,15 @@ file starts with a docstring giving its inputs, outputs and usage, and `python <
 |---|---|
 | `v012_global_model.pt` | **the final network** (chr18–21, 9 layers, 35 KB); run it with `v013_global_model.py predict` |
 | `models/v009_4chrom_pkg.pt`, `models/v009_full_pkg.pt`, `models/v012_val21_pkg.pt` | the 4-chromosome, 20-chromosome and chr21-held-out networks |
+| `v047_results_draft/v047_results_draft.docx`, `.pdf` | the Results draft of the manuscript |
+| `v047_results_draft/fig1`–`fig4` (`.jpg`, `.png`, `.pdf`) | main Figures 1–4, 600 dpi |
+| `v047_results_draft/panels_hires/` | the 600 dpi panels the main figures are assembled from |
 | `v047_results_draft/supplementary_figures.pdf` | supplementary figures S1–S35 of the manuscript |
+| `v046_neurips_draft/panels_fixed/` | the corrected architecture panels |
+| `v048_fig_pipeline_pair.png` | Fig. 1a pipeline panel |
+| `v050_*` | bulk Hi-C TAD comparison: bulk chr22 30 kb map (`.npz`), bulk boundaries and Arrowhead domains, summary table, and the population insulation profiles it reads (`v050_v035_insulation_chr22.npz`, an extract of the 212 MB `v035_tads_chr22.npz`) |
 | `v032_k562_figure_review.pdf` | every K562 figure with its caption (source of the supplement pages) |
-| `v043_k562_figures_editable/` | the editable PowerPoint deck and per-panel exports |
+| `v043_k562_figures_editable/` | the editable PowerPoint deck and per-panel exports (200 dpi PNGs included for the panels the main figures use) |
 | `v019_fig*.png` and `.tsv` | architecture, comparison, design search, ADMM benchmark and pipeline figures, with their tables |
 | `vNNN_*_summary.tsv`, `vNNN_*_per_cell.tsv`, `vNNN_*_per_layer.tsv` | the numbers behind each figure, one set per analysis (e.g. `v012_cv_summary.tsv`, `v025_k562_full_summary.tsv`, `v039_k562_training_set_comparison.tsv`) |
 | `v002_*`, `v003_*` | 300 kb and 30 kb chr21 TADs, CTCF, structure metrics, insulation arrays (`.npz`) |

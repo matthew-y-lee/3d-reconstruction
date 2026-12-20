@@ -71,6 +71,7 @@ a.plot([n for n, _ in adm22], [v[3] for _, v in adm22], 's--', color=GRAY, ms=4,
 a.plot(np.arange(1, len(net22) + 1), net22[:, 0], 'o-', color=ORANGE, ms=4, mec='white', lw=2, label='network, near Spearman')
 a.plot(np.arange(1, len(net22) + 1), net22[:, 3], 's--', color=ORANGE, ms=4, mec='white', lw=1.6, label='network, AUROC')
 a.set_xscale('log'); a.set_title('(a3) 30 kb chr22, test chromosome', loc='left', fontsize=10, pad=14)
+a.set_ylabel('near-pair Spearman / AUROC vs final ADMM')
 a.text(1.1, 0.45, 'ADMM run\nstopped at 22', fontsize=7.5, color=TEXT2, va='top'); panels.append(a)
 for a in panels:
     for n, lab in ((10, '10'), (22, '22'), (25, '25')):

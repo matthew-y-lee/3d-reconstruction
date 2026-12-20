@@ -1,0 +1,106 @@
+{
+ "stem": "v012_cv_curves",
+ "fig_size": [
+  26.0,
+  4.4
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    0.10999999999999993,
+    0.55,
+    6.443078206380208,
+    3.996621636284723
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Spearman, unobserved near pairs (|i\u2212j|<128) vs final ADMM"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    6.592307264539933,
+    0.55,
+    12.925385470920139,
+    3.996621636284723
+   ],
+   "n_axes": 1,
+   "titles": [
+    "Spearman, all unobserved pairs vs final ADMM"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    12.99538547092014,
+    0.55,
+    19.407692735460067,
+    3.996621636284723
+   ],
+   "n_axes": 1,
+   "titles": [
+    "AUROC (final \u2265 1), near pairs vs final ADMM"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    19.47769273546007,
+    0.55,
+    25.89,
+    3.996621636284723
+   ],
+   "n_axes": 1,
+   "titles": [
+    "AUROC (final \u2265 1), all pairs vs final ADMM"
+   ],
+   "axes": [
+    3
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "v008 global network, chromosome 4-fold CV (solid = validation chromosome, dotted = its training chromosomes)",
+   "box": [
+    0.26,
+    4.168621636284723,
+    7.59,
+    4.312
+   ],
+   "size": 11.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [],
+ "overlay": {
+  "file": "overlay",
+  "box": [
+   9.153333333333332,
+   0.015555555555555572,
+   16.846666666666664,
+   0.44855034722222226
+  ]
+ },
+ "tight_box": [
+  0.14999999999999994,
+  0.05555555555555557,
+  25.85,
+  4.312
+ ]
+}

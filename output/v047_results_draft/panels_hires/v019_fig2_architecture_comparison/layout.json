@@ -1,0 +1,332 @@
+{
+ "stem": "v019_fig2_architecture_comparison",
+ "fig_size": [
+  17.0,
+  13.5
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    0.24887152777777768,
+    9.393910649824273,
+    5.68886789185256,
+    12.783645833333335
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Validation AUROC, 300 kb chr21"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    5.769862093815513,
+    9.393910649824273,
+    11.179009433962262,
+    12.783645833333335
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Validation Spearman (slog)"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    11.29085265985325,
+    9.208355094268718,
+    16.699999999999996,
+    12.783645833333335
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Loss: train cells (open) vs validation cells (filled)"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    1.7072222222222222,
+    4.717135582073593,
+    6.0246875,
+    8.29242632113821
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Transformer variants: AUROC per epoch (mean of folds)"
+   ],
+   "axes": [
+    3
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    7.413768343815514,
+    4.717135582073593,
+    11.299528476913919,
+    8.29242632113821
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Unrolled network per layer vs ADMM per iteration"
+   ],
+   "axes": [
+    4
+   ]
+  },
+  {
+   "file": "panel_05",
+   "box": [
+    12.752897201953942,
+    4.526246976361364,
+    16.7,
+    8.29242632113821
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     30 kb chr21: AUROC / Spearman (hatched)"
+   ],
+   "axes": [
+    5
+   ]
+  },
+  {
+   "file": "panel_06",
+   "box": [
+    1.4694444444444446,
+    0.22591606987846977,
+    5.658018867924528,
+    3.801206808943088
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Transformer variants: train / val loss per epoch"
+   ],
+   "axes": [
+    6
+   ]
+  },
+  {
+   "file": "panel_07",
+   "box": [
+    6.99043501048218,
+    0.22591606987846977,
+    11.37921875,
+    3.884540142276421
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Unrolled network: train / val loss per step"
+   ],
+   "axes": [
+    7
+   ]
+  },
+  {
+   "file": "panel_08",
+   "box": [
+    12.511425576519915,
+    0.32614854600694204,
+    16.848036020583187,
+    3.801206808943088
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     30 kb: train (open) vs validation (filled) loss"
+   ],
+   "axes": [
+    8
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Unrolled ADMM network vs attention / DNA / convolution surrogates (same folds, windows and metric code; 300 kb chr21: 5 cell folds; 30 kb chr21: folds 0\u20132)",
+   "box": [
+    0.17,
+    13.073587239583333,
+    11.9615625,
+    13.23
+   ],
+   "size": 12.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [
+  {
+   "axes": 0,
+   "text": "a",
+   "box": [
+    2.21,
+    12.608333333333334,
+    2.39,
+    12.743645833333336
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 0
+  },
+  {
+   "axes": 1,
+   "text": "b",
+   "box": [
+    7.730990566037735,
+    12.608333333333334,
+    7.910990566037735,
+    12.743645833333336
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 1
+  },
+  {
+   "axes": 2,
+   "text": "c",
+   "box": [
+    13.251981132075471,
+    12.608333333333334,
+    13.431981132075471,
+    12.743645833333336
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 2
+  },
+  {
+   "axes": 3,
+   "text": "d",
+   "box": [
+    2.21,
+    8.117113821138211,
+    2.39,
+    8.252426321138211
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 3
+  },
+  {
+   "axes": 4,
+   "text": "e",
+   "box": [
+    7.730990566037735,
+    8.117113821138211,
+    7.910990566037735,
+    8.252426321138211
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 4
+  },
+  {
+   "axes": 5,
+   "text": "f",
+   "box": [
+    13.251981132075471,
+    8.117113821138211,
+    13.431981132075471,
+    8.252426321138211
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 5
+  },
+  {
+   "axes": 6,
+   "text": "g",
+   "box": [
+    2.21,
+    3.625894308943088,
+    2.39,
+    3.761206808943088
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 6
+  },
+  {
+   "axes": 7,
+   "text": "h",
+   "box": [
+    7.730990566037735,
+    3.709227642276421,
+    7.910990566037735,
+    3.844540142276421
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 7
+  },
+  {
+   "axes": 8,
+   "text": "i",
+   "box": [
+    13.251981132075471,
+    3.625894308943088,
+    13.431981132075471,
+    3.761206808943088
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 8
+  }
+ ],
+ "overlay": null,
+ "tight_box": [
+  0.17,
+  0.26591606987846983,
+  16.808036020583188,
+  13.23
+ ]
+}

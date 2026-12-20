@@ -18,6 +18,8 @@ import re
 import runpy
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
 import matplotlib
 
 matplotlib.use('Agg')
@@ -124,7 +126,7 @@ def export(fig, stem):
         b = Bbox([[bbox_in[0] - PAD, bbox_in[1] - PAD], [bbox_in[2] + PAD, bbox_in[3] + PAD]])
         with matplotlib.rc_context({'svg.fonttype': 'none'}):
             _orig_savefig(fig, os.path.join(d, name + '.svg'), format='svg', bbox_inches=b, transparent=True)
-            _orig_savefig(fig, os.path.join(d, name + '.png'), format='png', dpi=200, bbox_inches=b,
+            _orig_savefig(fig, os.path.join(d, name + '.png'), format='png', dpi=int(os.environ.get('V043_DPI', 200)), bbox_inches=b,
                           transparent=True)
         return [b.x0, b.y0, b.x1, b.y1]
 
@@ -158,6 +160,9 @@ def export(fig, stem):
                 layout['letters'].append(dict(axes=None, **info))
             else:
                 layout['texts'].append(_text_info(t, renderer, dpi))
+        if os.environ.get('V043_RESTYLE'):     # v049 house style (black text, capitalized titles / axis labels)
+            from v049_restyle import restyle
+            restyle(fig)
         fig.canvas.draw()
         for x in fig_texts + fig_other:
             x.set_visible(False)

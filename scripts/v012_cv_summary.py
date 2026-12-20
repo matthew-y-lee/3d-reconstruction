@@ -79,6 +79,7 @@ for a, (j, ttl) in zip(ax, panels):
     a.axvline(Kcv, color='#bbbbbb', lw=1)
     a.set_title(ttl + ' vs final ADMM', loc='left', fontsize=10)
     a.set_xlabel('layer'); a.set_xticks(ks)
+    a.set_ylabel(('AUROC' if j >= 3 else 'Spearman') + ' vs final ADMM')
     a.grid(color='#eeeeee', lw=0.8); a.set_axisbelow(True)
     for s in ('top', 'right'):
         a.spines[s].set_visible(False)

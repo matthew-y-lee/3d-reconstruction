@@ -1,0 +1,130 @@
+{
+ "stem": "v019_fig4_admm_benchmark",
+ "fig_size": [
+  17.0,
+  9.6
+ ],
+ "panels": [
+  {
+   "file": "panel_00",
+   "box": [
+    1.6259160698784723,
+    4.566842525445376,
+    4.82125,
+    8.787756944444443
+   ],
+   "n_axes": 1,
+   "titles": [
+    "300 kb chr21, validation cells"
+   ],
+   "axes": [
+    0
+   ]
+  },
+  {
+   "file": "panel_01",
+   "box": [
+    5.128472222222223,
+    4.566842525445376,
+    8.327499999999999,
+    8.787756944444443
+   ],
+   "n_axes": 1,
+   "titles": [
+    "30 kb chr21, held-out cells (fold 0)"
+   ],
+   "axes": [
+    1
+   ]
+  },
+  {
+   "file": "panel_02",
+   "box": [
+    8.634722222222223,
+    4.566842525445376,
+    11.938749999999999,
+    8.787756944444443
+   ],
+   "n_axes": 1,
+   "titles": [
+    "30 kb chr22, test chromosome"
+   ],
+   "axes": [
+    2
+   ]
+  },
+  {
+   "file": "panel_03",
+   "box": [
+    12.140972222222222,
+    4.570536373101627,
+    15.862594696969694,
+    8.787756944444443
+   ],
+   "n_axes": 1,
+   "titles": [
+    "     Accuracy vs time, test chr22"
+   ],
+   "axes": [
+    3
+   ]
+  },
+  {
+   "file": "panel_04",
+   "box": [
+    1.16275,
+    0.8213840713578906,
+    15.34,
+    3.7730173646578145
+   ],
+   "n_axes": 1,
+   "titles": [],
+   "axes": [
+    4
+   ]
+  }
+ ],
+ "texts": [
+  {
+   "text": "Benchmarking the unrolled network against ADMM stopped early",
+   "box": [
+    0.17,
+    9.245070041232639,
+    5.00046875,
+    9.408
+   ],
+   "size": 12.5,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0
+  }
+ ],
+ "letters": [
+  {
+   "axes": 3,
+   "text": "b",
+   "box": [
+    12.64375,
+    8.612444444444442,
+    12.82375,
+    8.747756944444443
+   ],
+   "size": 10.0,
+   "weight": "normal",
+   "style": "normal",
+   "color": "#000000",
+   "ha": "left",
+   "rotation": 0.0,
+   "panel": 3
+  }
+ ],
+ "overlay": null,
+ "tight_box": [
+  0.17,
+  0.8613840713578906,
+  15.822594696969695,
+  9.408
+ ]
+}
